@@ -1,0 +1,6 @@
+distance 2.0 spacing 0.8 width 18.0 places and strength (above 1: entangles) (392, np.float64(0.9705609618145661))
+distance 2.0 spacing 0.8 width 19.0 places and strength (above 1: entangles) (448, np.float64(0.9912794943098203))
+distance 2.0 spacing 0.8 width 20.0 places and strength (above 1: entangles) (484, np.float64(1.0023529779712508))
+distance 2.0 spacing 0.4 width 18.65 places and strength (above 1: entangles) (1696, np.float64(0.9917944164779486))
+distance 2.0 spacing 0.4 width 19.0 places and strength (above 1: entangles) (1780, np.float64(0.9992681055448854))
+distance 2.0 spacing 0.4 width 19.3 places and strength (above 1: entangles) (1828, np.float64(1.003049731074653))

@@ -1,0 +1,34 @@
+\section*{Data and code}
+
+Every number in this paper that is not an input from others is printed by a program in the repository and enters the text by machine. The repository also holds the saved
+output, the figures, the measured values used in them (folder \texttt{data/}, each with its source), and \texttt{SOURCES.md}, which says for each reference where in it the claim stands.
+The repository is at \url{https://github.com/likutamukonda/neutrino-collapse-length}.
+
+\section*{AI Use Disclosure}
+
+This paper was made with much help from an AI, Claude (Anthropic). The author worked with Claude Opus~5.5 at its highest effort setting until
+Claude Opus~5.6 was released to the public, and with Opus~5.6 from then on. The first draft of \Sec{sec:place} was also written by Opus~5.5. The file \texttt{LOG.md}
+in the repository notes the version for each step where it was recorded. While the theory was being developed, the author at times also
+brainstormed with the free version of ChatGPT (OpenAI) and with Gemini~4 Carbon (Google) at its high thinking level. The text, the programs and the numbers of
+this paper were made with Claude.
+
+\emph{What the author did.} The idea that an event has a complex position whose imaginary part is spin was his starting point; for
+single particles it was known before. The first claim of this paper, that gravity alone ends superpositions and that the lightest particle sets the smearing length, is his
+idea of 22 November 2026. He set the aims and the rules of the work, made the choices where there was one, and decided what the paper may
+claim. On 1 January 2027 he ran the program that prints every number of this paper, and the test of the theorem in \texttt{checks/theorem.py}, on his own computer. The results agree with the saved ones. He cannot check the derivations and the proofs himself yet, and he is learning the mathematics for it.
+
+\emph{What Claude did.} It worked out the derivations, found and proved the condition of \Sec{sec:theorem}, wrote all programs and
+figures, did the calculations and most of the reading, and wrote the text. A second
+Claude conversation reviewed the results. It found that an earlier version of the limiting distance held only for positions in line, and asked for every arrangement;
+that question led to the theorem. It then checked the theorem and the main numbers of the arrangements of two positions each with its own programs. A third conversation wrote
+this paper from the author's working notes and added the calculations for lines, discs and the search over arrangements. A fourth conversation then refereed the draft with programs of its own, which are in the
+folder \texttt{checks/}. It found that the earlier argument for the smallest spread held only for a particle at rest, which cannot be that sharp, and replaced it by
+Proposition~\ref{prop:spread}. It corrected the comparison of the two arrangements of the crystals and the limit on the smeared interaction, and it added four recent papers on the
+same question that the draft had missed. It confirmed the theorem, the tables and the numbers for lines and discs. At the author's wish the same conversation later added the known equations that the model gives back, the equations that it proposes, the measured data and the figures with them, and checked them with further programs of its own.
+
+\emph{What this does not guarantee.} No physicist has reviewed this paper. Author, writer and referee are not independent in the way that two groups of physicists are, because all four
+conversations use the same kind of AI and can share its blind spots. Most sources were read through a tool that
+answers questions about a page. The author then obtained nine older ones that were closed to it, and they were read as files. Of some only the abstract was read; the file \texttt{SOURCES.md} says which. Claude cannot trace every idea to
+the text it learned from. If something here is yours and your name is missing, please open an issue in the repository, and it will be added.
+
+The author answers for the whole paper. The file \texttt{HOW-THIS-WAS-MADE.md} in the repository gives more detail.

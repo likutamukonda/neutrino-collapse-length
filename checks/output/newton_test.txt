@@ -1,0 +1,13 @@
+alpha=-1 Yukawa range 27.0 um
+   gap 52: missing share of the force 0.0167; same for a ball blur R0 = 71.5 um -> m = 1.38 meV
+   gap 60: missing share of the force 0.0125; same for a ball blur R0 = 74.1 um -> m = 1.33 meV
+   gap 80: missing share of the force 0.0059; same for a ball blur R0 = 80.9 um -> m = 1.22 meV
+   gap 100: missing share of the force 0.0028; same for a ball blur R0 = 87.8 um -> m = 1.12 meV
+   by equal spread: R0 = sqrt5 * L = 60.4 um -> m = 1.63 meV
+alpha=-1 Yukawa range 38.6 um
+   gap 52: missing share of the force 0.0504; same for a ball blur R0 = 91.6 um -> m = 1.08 meV
+   gap 60: missing share of the force 0.0409; same for a ball blur R0 = 94.3 um -> m = 1.05 meV
+   gap 80: missing share of the force 0.0244; same for a ball blur R0 = 101.1 um -> m = 0.98 meV
+   gap 100: missing share of the force 0.0145; same for a ball blur R0 = 108.0 um -> m = 0.91 meV
+   by equal spread: R0 = sqrt5 * L = 86.3 um -> m = 1.14 meV
+first difference: 2 R0 = 52 um -> m = 3.794749615384615

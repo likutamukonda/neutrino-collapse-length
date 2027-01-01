@@ -1,0 +1,4 @@
+label,power_W_per_kg,kind,source,where_in_the_source
+Copper stage at millikelvin,1e-11,"largest unexplained heat leak, order of magnitude",VinanteUlbricht2021,"arXiv:2109.14980, text on the nuclear demagnetization stage, about 10 pW/kg"
+Neptune,2e-11,"power radiated beyond sunlight, order of magnitude",VinanteUlbricht2021,"arXiv:2109.14980, text on the outer planets, about 20 pW/kg"
+Coldest neutron stars,1e-7,"power radiated, order of magnitude",VinanteUlbricht2021,"arXiv:2109.14980, text on neutron stars, about 100 nW/kg, after Tilloy and Stace arXiv:1901.05477"

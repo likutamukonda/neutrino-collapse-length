@@ -1,0 +1,208 @@
+\section{The condition for entanglement by gravity}\label{sec:theorem}
+
+\subsection{The question}\label{sec:question}
+
+Two bodies are \emph{entangled} when their joint state is not a mixture of states in which each body has a state of its
+own. Two proposals of 2017 want to test gravity with this: bring two masses, each in a superposition of positions, close to each other,
+and see whether their gravity entangles them \cite{Bose2017,Marletto2017}. In the model of \Sec{sec:rule} two things
+happen at once. The Newtonian attraction gives each pair of positions its own phase, and that entangles. The new term of
+\Eq{eq:master} destroys coherence, and that works against it.
+
+One might expect that the second always wins, because in models where gravity is a classical channel between two
+bodies it cannot entangle them; Kafri, Taylor and Milburn show that for two resonators \cite{Kafri2014}. Trillo and
+Navascués found that the Di\'osi--Penrose model behaves differently \cite{Trillo2025}. The pair becomes entangled if its positions are
+closer than a limiting distance of the order of the smearing length, and that distance grows when the positions are spread across the
+line that joins the bodies. They worked out two arrangements for a Gaussian smearing.
+
+The question has since been taken up from several sides. Angeli and Carlesso give a criterion for Gaussian states of two bodies that move little
+\cite{AngeliCarlesso2026}. Braccini and others treat all theories without memory in which gravity stays classical. Two compact masses in two positions each, along the line that
+joins them, are not entangled without a smearing, and with one only where the smearing has weakened the attraction to about a sixth of Newton's
+\cite{Braccini2026}. Layton and Panella give the criterion for two positions each, for any noise, and show that two wide plates become
+entangled without any smearing \cite{LaytonPanella2026}. Their paper appeared on 23 December 2026, a few days before this one was written. Feng, Vedral and Marletto trace the
+entanglement to the non-local noise of the model \cite{Feng2025}.
+
+What this section adds is the condition for any number of positions, and the proof that as long as it holds, no state with a
+positive partial transpose (\Sec{sec:setting}) ever loses it, whatever the bodies do by themselves. It is new only in the sense that we did not
+find it elsewhere. The tools in it are old, and the question is that of Trillo and Navascués.
+
+\subsection{Setting}\label{sec:setting}
+
+Body $A$ has the mass $m_A$ and can be found in the positions $\va$ of a finite set, body $B$ has the mass $m_B$ and the positions
+$\vb$. Both are small against $\Rz$. (For larger bodies the same proof holds with $\Ub$ and $\Vp$ averaged
+over their shapes.) From here on, distances are in units of $\Rz$. The state is a density matrix with the entries
+$\rho(\va,\vb;\va',\vb')$. We need two functions of the distance $r$:
+\begin{itemize}
+\item $\Ub(r)$, the smeared pair energy of \Eq{eq:U}, or its counterpart for another shape of the smearing. It comes from the
+new term.
+\item $\Vp(r)$, the attraction between the two bodies, as it stands in $H$: the pair $(\va,\vb)$ has the energy
+$-(Gm_Am_B/\Rz)\,\Vp(\va-\vb)$. For Newton's law $\Vp(r)=1/r$; if the interaction is smeared as well, $\Vp=\Ub$.
+\end{itemize}
+Here $\Ub(\va-\va')$ stands for $\Ub(\abs{\va-\va'})$. We call the choice $\Vp=1/r$ the \emph{Newtonian interaction} and
+$\Vp=\Ub$ the \emph{smeared interaction}. Tilloy and Di\'osi smear both, because in their derivation the attraction and the decoherence come from one
+measured field \cite{TilloyDiosi2017}. We take the Newtonian interaction as the main case and give both, for the reason named in
+\Sec{sec:againstlength}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{setting}
+\caption{Two bodies with two positions each. Every position is smeared over a ball of radius $\Rz$. The distances within a body (full lines) decide how fast it loses its own
+coherence. The four distances between the bodies (broken lines) decide how strongly they are drawn into a joint state. What to see: the condition of \Sec{sec:thethm} weighs the
+broken lines against the full ones.}
+\label{fig:setting}
+\end{figure}
+
+To test for entanglement we use the \emph{partial transpose} $\rho^{\Gamma}$: exchange the two indices of body $B$ and leave those
+of $A$,
+\begin{equation}\label{eq:pt}
+  \rho^{\Gamma}(\va,\vb;\va',\vb')=\rho(\va,\vb';\va',\vb) .
+\end{equation}
+Peres showed that a state that is not entangled has a $\rho^\Gamma$ without negative eigenvalues \cite{Peres1996}. So one
+negative eigenvalue proves entanglement. For two positions each the reverse holds as well: no negative eigenvalue means no
+entanglement \cite{Horodecki1996}. For more positions it does not, but a state whose $\rho^\Gamma$ has no negative
+eigenvalue is at least of no use as a source of entanglement: no pure entangled pair can be distilled from any number of copies
+\cite{Horodecki1998}. We call a matrix without negative eigenvalues \emph{positive}, and we say that a state has
+a positive partial transpose if $\rho^\Gamma$ is positive.
+
+\subsection{The theorem}\label{sec:thethm}
+
+\begin{theorem}\label{thm:main}
+Let the state obey \Eq{eq:master}, where $H$ contains the interaction between the bodies and any motion of each body by itself.
+Consider the condition
+\begin{equation}\label{eq:condition}
+\begin{split}
+  \sum_{\va,\va'}p^*(\va)\,p(\va')\,\Ub(\va-\va')&+\sum_{\vb,\vb'}q^*(\vb)\,q(\vb')\,\Ub(\vb-\vb')\\
+  &-2\Re\sum_{\va,\vb}p^*(\va)\,q(\vb)\,\bigl[\Ub(\va-\vb)-\ii\,\Vp(\va-\vb)\bigr]\;\ge\;0
+\end{split}
+\end{equation}
+for all complex weights $p$ on the positions of $A$ and $q$ on the positions of $B$ that add up to zero, $\sum_{\va}p(\va)=0$ and
+$\sum_{\vb}q(\vb)=0$.
+\begin{enumerate}
+\item[(i)] If \Eq{eq:condition} holds, then every state that has a positive partial transpose keeps it for ever, whatever
+each body does by itself. In particular, gravity never makes distillable entanglement.
+\item[(ii)] If \Eq{eq:condition} fails for some $p$ and $q$ and the bodies do not move by themselves, then the product state in which each body is spread
+evenly over its positions becomes entangled at once, and it is entangled for all short enough times.
+\end{enumerate}
+\end{theorem}
+
+The masses and Newton's constant do not appear in \Eq{eq:condition}. Whether gravity can entangle depends on the arrangement of the
+positions alone, measured in units of $\Rz$. The masses only set how fast it happens.
+
+The three sums have a direct meaning. The weights $p$ and $q$ are like charges placed on the positions, with total
+charge zero on each side. The first two sums are the energies of the charges of $A$ and of $B$ among themselves, and they
+come from the loss of coherence in each body. The third is the energy between the two groups, and it holds what
+the bodies do to each other. Gravity can entangle when some pattern of charges has more energy between the groups than within
+them.
+
+\subsection{Proof}\label{sec:proof}
+
+\emph{Step 1: the entries of $\rho$ change one by one.} In the basis of positions the mass density is a number, so
+\Eq{eq:master} without the bodies' own motion reads
+\begin{equation}\label{eq:entry}
+  \partial_t\rho(\va,\vb;\va',\vb')=\Bigl\{\frac{\ii\,Gm_Am_B}{\hb\Rz}\bigl[\Vp(\va-\vb)-\Vp(\va'-\vb')\bigr]-\frac{\EG}{\hb}\Bigr\}\,\rho(\va,\vb;\va',\vb').
+\end{equation}
+\Eq{eq:tau} with the difference of the mass densities of the pair in $(\va,\vb)$ and of the pair in $(\va',\vb')$ gives
+\begin{equation}\label{eq:EGpair}
+\begin{split}
+  \EG=\frac{G}{\Rz}\Bigl\{&m_A^2\bigl[\Ub(0)-\Ub(\va-\va')\bigr]+m_B^2\bigl[\Ub(0)-\Ub(\vb-\vb')\bigr]\\
+  &+m_Am_B\bigl[\Ub(\va-\vb)+\Ub(\va'-\vb')-\Ub(\va-\vb')-\Ub(\va'-\vb)\bigr]\Bigr\} .
+\end{split}
+\end{equation}
+
+\emph{Step 2: the partial transpose.} By \Eq{eq:pt} the entry $(\va,\vb;\va',\vb')$ of $\rho^\Gamma$ changes at the rate
+\eqref{eq:entry} with $\vb$ and $\vb'$ exchanged. Sorting the terms gives
+\begin{equation}\label{eq:sorted}
+  \partial_t\rho^\Gamma(\alpha,\alpha')=\frac{G}{\hb\Rz}\bigl[K(\alpha,\alpha')+f(\alpha)+f(\alpha')\bigr]\,\rho^\Gamma(\alpha,\alpha') ,
+\end{equation}
+where $\alpha=(\va,\vb)$ and $\alpha'=(\va',\vb')$ stand for pairs of positions, $f(\alpha)=m_Am_B\Ub(\va-\vb)-\tfrac12(m_A^2+m_B^2)\Ub(0)$ is real, and
+\begin{equation}\label{eq:K}
+  K(\alpha,\alpha')=m_A^2\Ub(\va-\va')+m_B^2\Ub(\vb-\vb')-m_Am_B\Bigl\{[\Ub-\ii\Vp](\va-\vb')+[\Ub+\ii\Vp](\va'-\vb)\Bigr\} .
+\end{equation}
+The matrix $K$ is Hermitian. The solution is, with $s=Gt/(\hb\Rz)$,
+\begin{equation}\label{eq:solution}
+  \rho^\Gamma_t(\alpha,\alpha')=\ee^{sf(\alpha)}\;\ee^{sK(\alpha,\alpha')}\;\ee^{sf(\alpha')}\;\rho^\Gamma_0(\alpha,\alpha') .
+\end{equation}
+The outer factors multiply row $\alpha$ and column $\alpha'$ by positive numbers. That never changes whether a matrix is
+positive. So everything hangs on the matrix with the entries $\ee^{sK(\alpha,\alpha')}$, where the exponential is taken
+entry by entry.
+
+\emph{Step 3: Schoenberg's theorem.} The matrix with the entries $\ee^{sK(\alpha,\alpha')}$ is positive for all $s\ge0$ exactly if
+\begin{equation}\label{eq:cpd}
+  \sum_{\alpha,\alpha'}c^*(\alpha)\,c(\alpha')\,K(\alpha,\alpha')\ge0\quad\text{for all $c$ with }\sum_\alpha c(\alpha)=0 .
+\end{equation}
+Schoenberg proved this in 1938 for the squared distances of a metric space \cite{Schoenberg1938}. The proof for Hermitian matrices is short, and we
+give it. Suppose \Eq{eq:cpd} holds and pick one pair of positions, $\alpha_0$. The matrix
+$P(\alpha,\alpha')=K(\alpha,\alpha')-K(\alpha,\alpha_0)-K(\alpha_0,\alpha')+K(\alpha_0,\alpha_0)$ is then positive, because summing it against any
+weights $c$ is the same as summing $K$ against $c$ with the missing weight $-\sum c$ added at $\alpha_0$. So $K$ is $P$ plus a function of $\alpha$ plus the complex conjugate of the same function
+of $\alpha'$, and $\ee^{sK}$ is $\ee^{sP}$ with its rows and columns multiplied by numbers that are conjugate to
+each other, which keeps positivity. The matrix
+$\ee^{sP}=1+sP+\tfrac12s^2P^2+\dots$, with powers taken entry by entry, is positive because the entrywise product of positive matrices is
+positive (Schur). Conversely, let $\ee^{sK}$ be positive for all $s>0$ and let $\sum c=0$. Then
+$\sum c^*c'(\ee^{sK}-1)/s\ge0$, and $s\to0$ gives \Eq{eq:cpd}.
+
+\emph{Step 4: only sums of weights count.} Put $p(\va)=\sum_{\vb}c(\va,\vb)$ and $q(\vb)=\sum_{\va}c(\va,\vb)$. Each term of
+\Eq{eq:K} depends on one position of $\alpha$ and one position of $\alpha'$ only, so the sums over the two others can be done, and \Eq{eq:cpd}
+becomes \Eq{eq:condition} with $m_Ap$ in place of $p$ and $m_Bq$ in place of $q$. Both weights add up to $\sum c=0$. Any two such
+weights can occur: take $c(\va,\vb)=p(\va)\,\delta_{\vb\vb_0}+\delta_{\va\va_0}\,q(\vb)$. Since $p$ and $q$ are arbitrary, the
+masses can be absorbed in them, and \Eq{eq:cpd} is equivalent to \Eq{eq:condition}.
+
+\emph{Step 5: conclusion.} If \Eq{eq:condition} holds, $\rho^\Gamma_t$ is, up to positive factors on rows and columns,
+the entrywise product of two positive matrices and therefore positive. The motion of each body by itself also keeps the partial
+transpose positive, since it acts on $\rho^\Gamma$ as a motion of $A$ and a reversed motion of $B$. Trotter's formula
+builds the full evolution out of short alternating steps of both kinds, and the limit of positive matrices is positive. That is
+(i). If \Eq{eq:condition} fails, there is a $c$ with $\sum c=0$ that makes the sum in \Eq{eq:cpd} negative. For the evenly
+spread product state $\rho^\Gamma_0$ is the same number $1/N$ in every entry, where $N$ is the number of pairs of
+positions. Then
+\begin{equation}
+  \sum_{\alpha,\alpha'}\tilde c^*(\alpha)\,\tilde c(\alpha')\,\rho_t^\Gamma(\alpha,\alpha')=\frac sN\sum_{\alpha,\alpha'}c^*(\alpha)\,c(\alpha')\,K(\alpha,\alpha')+O(s^2)
+  ,\qquad \tilde c(\alpha)=\ee^{-sf(\alpha)}c(\alpha),
+\end{equation}
+which is negative for short times. So $\rho^\Gamma_t$ has a negative eigenvalue and the state is entangled. That is (ii).
+\hfill$\square$
+
+\medskip
+\emph{Remarks.} (a) The bodies may carry inner states, such as the spins that are used for the read-out in Ref.~\cite{Bose2017}. The rates do
+not depend on them, so part (i) holds with inner states of any kind that take part only in the motion of their own body.
+(b) If the bodies move freely through two separate regions, \Eq{eq:condition} has to hold for every finite set of
+positions in these regions. The proof of (i) carries over as long as $\Vp$ is bounded there, that is, as long as the regions
+do not touch. (c) Part (ii) says when entanglement begins. It does not say how long it lasts or how large it
+gets. In the end the loss of coherence wins, as Trillo and Navascués point out \cite{Trillo2025}.
+
+The program \texttt{code/theorem\_check.py} tests the theorem without using its proof. It draws random arrangements
+of two to four positions for each body, random masses and three combinations of smearing and interaction, and follows the full density
+matrix. In \val{thm:n} arrangements that fulfil \Eq{eq:condition} no negative eigenvalue appears, in \val{thm:n} that do not
+one appears in every case, and in \val{thm:moved} that fulfil it none appears when both bodies also move and are disturbed at
+random \status{calculated}.
+
+\subsection{Two positions each}\label{sec:twoplaces}
+
+Let $A$ stand in $\va_1,\va_2$ and $B$ in $\vb_1,\vb_2$. Weights that add up to zero are then $p=(x,-x)$ and $q=(y,-y)$, and
+\Eq{eq:condition} becomes a condition on a $2\times2$ matrix. For a function $g$ of the distance write
+\begin{equation}
+  S_g=g(\va_1-\vb_1)+g(\va_2-\vb_2)-g(\va_1-\vb_2)-g(\va_2-\vb_1) .
+\end{equation}
+\begin{corollary}\label{cor:two}
+For two positions each, gravity entangles the bodies for short times exactly if
+\begin{equation}\label{eq:two}
+  S_{\Ub}^2+S_{\Vp}^2\;>\;4\,\bigl[\Ub(0)-\Ub(\va_1-\va_2)\bigr]\bigl[\Ub(0)-\Ub(\vb_1-\vb_2)\bigr] ,
+\end{equation}
+and if this fails, no state of the pair that is not entangled ever becomes entangled.
+\end{corollary}
+\emph{Proof.} The left side of \Eq{eq:condition} is
+$2[\Ub(0)-\Ub(\va_1-\va_2)]\abs x^2+2[\Ub(0)-\Ub(\vb_1-\vb_2)]\abs y^2-2\Re\{x^*y\,(S_{\Ub}-\ii S_{\Vp})\}$. It is never negative
+exactly if $\abs{S_{\Ub}-\ii S_{\Vp}}^2$ does not exceed the product of the two factors in front. For two positions each a positive partial
+transpose means no entanglement \cite{Horodecki1996}. \hfill$\square$
+
+As a criterion for the start of entanglement, \Eq{eq:two} is the same as Eq.~(9) of Layton and Panella \cite{LaytonPanella2026}, found by another road.
+
+In words: the right side is the product of the rates at which each body alone loses its coherence. On the left, $S_{\Vp}$ is the
+difference of the phases that the attraction makes, and this is what entangles. The term $S_{\Ub}$ comes from the noise that the two bodies
+share. Without the attraction it could never entangle them, because the smeared energy of charges is never negative and that alone
+gives $S_{\Ub}^2\le4[\Ub(0)-\Ub(\va_1-\va_2)][\Ub(0)-\Ub(\vb_1-\vb_2)]$. Together with the attraction it lowers the threshold,
+because noise that hits both bodies in the same way leaves some of their joint coherences untouched.
+
+\subsection{What the theorem leaves open}\label{sec:thmopen}
+
+For more than two positions a positive partial transpose rules out entanglement that can be distilled. It does not rule
+out \emph{bound} entanglement, which exists but cannot be distilled \cite{Horodecki1998}. Whether gravity could make
+a bound kind in this model when \Eq{eq:condition} holds is not known to us. For the experiments in \Sec{sec:experiments}, with two positions
+each, the question does not arise.

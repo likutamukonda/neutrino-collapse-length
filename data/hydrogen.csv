@@ -1,0 +1,4 @@
+quantity,value,error,unit,source,where_in_the_source
+2s1/2 to 2p3/2,9911.200,0.012,MHz,HagleyPipkin1994,"abstract (record of the paper): 9911.200(12) MHz"
+2p1/2 to 2s1/2 (Lamb shift),1057.8298,0.0032,MHz,Bezginov2019,"text: 909.8717(32) MHz measured, 1057.8298(32) MHz without the hyperfine part"
+g of the electron,2.00231930436118,0.00000000000026,1,FanEtAl2023,"arXiv:2209.13084, abstract"

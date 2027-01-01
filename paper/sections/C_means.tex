@@ -1,0 +1,33 @@
+\section{Means, momentum spread and noise}\label{app:means}
+
+This appendix proves Proposition~\ref{prop:means} and derives \Eq{eq:noise}. In the basis of positions the mass density $\hat\mu(\vy)$ is the number $\sum_i\mu_i(\vy-\vx_i)$, with $\mu_i$ the smeared density of body $i$ when it sits at the origin. So the new term of \Eq{eq:master} multiplies the entry $\rho(x,x')$ by
+\begin{equation}
+  -\Lambda(x,x')=-\frac{G}{2\hb}\iint\frac{\Delta\mu(\vy)\,\Delta\mu(\vz)}{\abs{\vy-\vz}}\,\dd^3y\,\dd^3z,\qquad
+  \Delta\mu(\vy)=\sum_i\bigl[\mu_i(\vy-\vx_i)-\mu_i(\vy-\vx_i')\bigr] .
+\end{equation}
+$\Lambda$ is never negative, it is zero for $x=x'$, and there its first derivatives vanish as well, because $\Delta\mu$ enters twice.
+
+\emph{Step 1: probabilities.} On the diagonal $\Lambda=0$. So $\partial_tP$ comes from the Hamiltonian alone. Its potential energy gives $\mathcal V(x)-\mathcal V(x')=0$ there, and its kinetic energy gives $-\sum_i\nabla_i\cdot\vect j_i$, as in every textbook.
+
+\emph{Step 2: means.} For any operator $A$, $\dd\mean A/\dd t$ contains from the new term $-\tr(A\,\Lambda\rho)$, where $\Lambda\rho$ is the product entry by entry. If $A$ is a function of the positions, only the diagonal counts, and the contribution is zero. For $A=\vp_i=-\ii\hb\nabla_i$ it is $\ii\hb\int\nabla_i[\Lambda(x,x')\rho(x,x')]_{x'=x}\,\dd x=0$, because $\Lambda$ and its first derivative vanish on the
+diagonal. This leaves $\dd\mean{\vx_i}/\dd t=\mean{\vp_i}/m_i$ and $\dd\mean{\vp_i}/\dd t=-\mean{\nabla_i\mathcal V}$.
+
+\emph{Step 3: the spread of the momenta.} For $A=\vp_i^2=-\hb^2\nabla_i^2$ the contribution is
+$\hb^2$ times the mean of $\nabla_i^2\Lambda$ at $x'=x$. Only body $i$ is moved, and for a shift $\vect d$ of one body
+\begin{equation}
+  \hb\Lambda(\vect d)=\EG(\vect d)=G\iint\frac{\mu_i(\vy)\mu_i(\vz)-\mu_i(\vy)\mu_i(\vz-\vect d)}{\abs{\vy-\vz}}\,\dd^3y\,\dd^3z .
+\end{equation}
+With $\nabla^2(1/r)=-4\pi\delta(\vect r)$ this gives $\hb\nabla^2_{\vect d}\Lambda=4\pi G\int\mu_i^2\,\dd^3x$ at $\vect d=0$, and so $4\pi G\hb\int\mu_i^2\,\dd^3x$ for the growth of $\mean{\vp_i^2}$. \hfill$\square$
+
+For an even ball of radius $\Rz$ and mass $m$ the integral is $m^2/(\tfrac43\pi\Rz^3)$, hence $3G\hb m^2/\Rz^3$ and \Eq{eq:heat}. The energy of all particles grows at this rate in every state, since $\mathcal V$ is a function of the positions and is not touched.
+
+\emph{Spread of the position.} In free motion each axis gets one third, $\dd\mean{p^2}/\dd t=2D$ with $D=\tfrac23\pi G\hb\int\mu^2\,\dd^3x$, which is $G\hb m^2/(2\Rz^3)$ for a small body. Integrating \Eq{eq:newton} for the second moments gives an extra $2Dt^3/(3m^2)$ in $\Delta x^2$ after the time $t$. For any small body this is $G\hb t^3/(3\Rz^3)$, whatever its mass, and after one second at $5\meV$ it amounts to a width of $\val{spreadneutron}$\,m.
+
+\emph{Width of single runs.} The master equation speaks of all runs of an experiment together. The new term is also what a continuous measurement of the position does, and then one can follow a single run. For a pure Gaussian packet with the variances $V_x$ and $V_p$ of position and momentum and their covariance $C$ on one axis, the equations are
+\begin{equation}
+  \dot V_x=\frac{2C}m-\frac{8D}{\hb^2}V_x^2,\qquad \dot C=\frac{V_p}m-\frac{8D}{\hb^2}V_xC,\qquad \dot V_p=2D-\frac{8D}{\hb^2}C^2 .
+\end{equation}
+They come to rest at $C=\hb/2$ and $V_x^2=\hb^3/(8mD)=\hb^2\Rz^3/(4Gm^3)$. So the width $\sqrt{V_x}$ is $\sigma_*/\sqrt2$, with $\sigma_*$ of \Eq{eq:width}. A referee program follows them from four different starts to that value.
+
+\emph{Noise.} The same growth would come from a random force without memory whose spectral density, counted for positive frequencies only, is $S_F=4D$ per axis. The acceleration of the centre of a body of mass $M$ then has $S_a=4D/M^2=\tfrac83\pi G\hb\int\mu^2\,\dd^3x/M^2$. For a body with the even density $\varrho$, large against $\Rz$, the
+integral is $\varrho M$, which gives \Eq{eq:noise}. For a body small against $\Rz$ it is $S_a=2G\hb/\Rz^3$ whatever the mass, that is $\sqrt{S_a}=\val{noise:5}\,\mathrm{m\,s^{-2}/\sqrt{Hz}}$ at $5\meV$.

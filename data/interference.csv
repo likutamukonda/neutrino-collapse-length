@@ -1,0 +1,6 @@
+label,mass_u,separation_m,time_s,time_kind,contrast_percent,contrast_error_percent,source,where_in_the_source
+Rubidium atoms far apart,86.909,0.16,1.4,"twice the time between two pulses, 0.7 s",,,Asenbaum2016,"arXiv:1610.03832: separation as large as 16 cm, abstract; T = 700 ms in the text (the caption of Fig. 4 has 900 ms); no contrast given; two interferometers with a stable phase difference"
+Caesium atom held for a minute,132.905,1.9e-6,70,hold time as published,2.86,1.00,Panda2024,"arXiv:2210.07289, text (separation 1.9 um from T = 0.267 ms) and Extended Data Table 1 (contrast at 70 s)"
+Large organic molecule,10123,266e-9,2.47e-3,our estimate: twice 10.5 cm at 85 m/s,33,2,Eibenberger2013,"arXiv:1310.8343: 10123 amu, 266 nm, 85 m/s, G1 to G2 10.5 cm, visibility 33(2) %"
+Molecules of 27 000 u,26777,266e-9,7.5e-3,coherence time as published,25,3,Fein2019,"text: most abundant mass 26777 Da, 266 nm, coherence time 7.5 ms, visibility 25 +- 3 % at 1.2 W"
+Sodium cluster,172000,133e-9,12.3e-3,our estimate: twice 0.983 m at 160 m/s,10,1,Pedalino2026,"PMC12823444: mean mass about 172 kDa, 133 nm, L = 0.983 m, about 160 m/s, V = 0.10 +- 0.01"

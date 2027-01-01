@@ -1,0 +1,367 @@
+P. Place and spin: checks of known results in the conventions of the paper
+   checkNJlinear                = 6\times 10^{-14}       (5.576149712602052e-14)
+   largest gap from complex-linear motion of N + iJ under 40 random Lorentz maps
+   checkNJorth                  = 3\times 10^{-13}       (3.1092612344768906e-13)
+   largest gap of that complex 3x3 matrix W from W W^T = 1 and det W = 1
+   checkPushTurn                = 1\times 10^{-13}       (9.769962616701378e-14)
+   largest gap between a push of rapidity eta and a turn by the imaginary angle -i eta
+   checkNJtrials                = 40                     (40.0)
+   checkSTA                     = 4\times 10^{-16}       (4.440892098500626e-16)
+   largest gap in the relations of Appendix A, the two multiplication tables, the rotors and the norm
+   checkSTArank                 = 8                      (8.0)
+   real dimension spanned by 1, I, sigma_k, I sigma_k (8 = the even part of the algebra)
+Q. The smallest spread of the frame-independent centre of a free particle with spin 1/2, all three directions together
+   checkSpread                  = 1\times 10^{-16}       (1e-16)
+   largest gap in the algebra of the pushes, the world-line condition of the frame-independent centre, the commutators and X^2
+   checkOthers                  = 0.1                    (0.14345345289545466)
+   how far the other two centres miss the world-line condition, at least
+   spread:0                     = 1.243                  (1.243088946602808)
+   spread:1                     = 1.165                  (1.1654162327740383)
+   spread:2                     = 1.125                  (1.1246460490360353)
+   spread:5                     = 1.071                  (1.07139673267194)
+   spread:10                    = 1.042                  (1.04166329686283)
+   spread:100                   = 1.005                  (1.0049019595299615)
+   smallest spread in units of hbar/(2mc) for the orbital numbers l = 0, 1, 2, 5, 10, 100 (total angular momentum l + 1/2)
+L. Known equations recovered: from boosts to Dirac and Pauli, hydrogen for the three centres, neutrons above a mirror
+   checkDirac                   = 5\times 10^{-15}       (5.484097192022683e-15)
+   largest gap in Dirac's equation for a boosted spin, 40 random boosts
+   checkBoost                   = 4\times 10^{-16}       (4.440892098500626e-16)
+   largest gap between the printed rule for the boost of N and J and the motion of the tensor
+   (sigma.Pi)^2 = Pi^2 - hbar q sigma.B holds with symbols for any vector potential
+   slow:atom                    = 1.3\times 10^{-5}      (1.3312838611923946e-05)
+   slow:cluster                 = 7\times 10^{-14}       (7.120960358743158e-14)
+   size of the next term, v^2/4c^2: electron in hydrogen (v = alpha c), sodium cluster at 160 m/s
+   H:measured                   = 10969.030              (10969.0298)
+   H:error                      = 0.012                  (0.012419339757008018)
+   H:low                        = 0.18                   (0.1800162055568988)
+   measured 2p1/2 to 2p3/2 in MHz: the sum of two measured intervals
+   H:unit                       = 10949.3                (10949.283768767635)
+   H:gapunit                    = -19.7                  (-19.746031232365567)
+   H:withg                      = 10974.7                (10974.678490364337)
+   H:gapwithg                   = +5.6                   (5.648690364336289)
+   H:withrecoil                 = 10968.7                (10968.687689368504)
+   H:gapwithrecoil              = -0.34                  (-0.34211063149632537)
+   H:withnext                   = 10969.053              (10969.052763170472)
+   H:gapwithnext                = +0.023                 (0.022963170471484773)
+   charge at the frame-independent centre: g = 2 and a heavy proton; measured g; moving proton; next order of Dirac's equation; and the gaps to the measured value
+   H:wigner                     = 21.9                   (21.900830334378757)
+   H:energy                     = 32.8                   (32.83260790558704)
+   H:frameGHz                   = 10.97                  (10.969052763170472)
+   the same for the charge at the centre of Newton and Wigner and at the centre of energy, GHz
+   n:13                         = 462.9                  (462.9269539642221)
+   nsigma:13                    = 1.4                    (1.4408046429060908)
+   npercent:13                  = 0.4                    (0.4046094140205625)
+   n:14                         = 647.1                  (647.1038343272182)
+   nsigma:14                    = 1.5                    (1.497869818212065)
+   npercent:14                  = 0.4                    (0.41665116628228915)
+   n:16                         = 972.34                 (972.3396993071947)
+   nsigma:16                    = 3.9                    (3.9191724400438943)
+   npercent:16                  = 0.05                   (0.04836794107454523)
+   transitions 1-3, 1-4, 1-6 of the neutron in Hz, from Schroedinger's equation with m g z; gap of the measured value in its errors and in percent
+   n:height                     = 13.7                   (13.72221834093433)
+   turning height of the lowest level, um
+   n:rule                       = 1\times 10^{-23}       (9.717596787666347e-24)
+   the most that the rule can broaden such a level, 1/s, at KATRIN's limit
+A. Checks of the building blocks
+   checkUball                   = 4\times 10^{-8}        (3.5360188999078446e-08)
+   largest gap between the closed form of U and its Fourier integral, at seven distances
+   checkEGpoint                 = 1\times 10^{-7}        (1.4550138160984716e-07)
+   relative gap between E_G of a very small ball and G m^2 [U(0) - U(d)] / R0
+B. The blur length
+   Rcoef                        = 98.66                  (98.66349016919823)
+   R0 in micrometres for a lightest neutrino of 1 meV; it falls as 1/m
+   Rkatrin                      = 0.22                   (0.21925220037599605)
+   KATRINmeV                    = 450                    (450.0)
+   Relectron                    = 1.9\times 10^{-13}     (1.9307963359931515e-13)
+   Rproton                      = 1.1\times 10^{-16}     (1.051544549612677e-16)
+   mAtBlurMax                   = 0.99                   (0.9866349016919822)
+   mass in meV at which R0 reaches the largest useful value, 1e-4 m
+   RkatrinOverLimit             = 487                    (487.2271119466579)
+   the smallest blur that KATRIN leaves open, over the lower limit on the blur
+   Rdesi                        = 4.3                    (4.289716963878184)
+   DESImeV                      = 23                     (23.0)
+   the blur at the cosmological limit on the lightest neutrino, um
+   pthree:a                     = 2.9                    (2.9)
+   pthree:b                     = 5.3                    (5.3)
+   pthree:c                     = 6.7                    (6.7)
+   pthree:d                     = 7.4                    (7.4)
+   pthree:main                  = 7.07                   (7.07)
+   pthree:sumlo                 = 62                     (62.0)
+   pthree:sumhi                 = 69                     (69.0)
+   DESInew                      = 59.2                   (59.2)
+   pthreeR:main                 = 14                     (13.9552319899856)
+   pthreeR:lo                   = 13                     (13.332904076918679)
+   pthreeR:hi                   = 34                     (34.0218931617925)
+   lightest neutrino in paper 3 of the series (meV, inputs), and the smearing length that belongs to it, um
+   ballrms                      = 1.29                   (1.2909944487358056)
+   radius of an even ball over its root mean square distance from the centre: the ball that spreads as much as the sharpest centre
+   Ufar                         = 1.2                    (1.2)
+   blurmin                      = 4.5\times 10^{-10}     (4.5e-10)
+   blurmax                      = 1\times 10^{-4}        (0.0001)
+   the two limits of others on the blur, in metres (inputs, see SOURCES.md)
+R. The rule: normalization, heat, and how soft the largest useful blur is
+   eightpi                      = 25.1                   (25.132741228718345)
+   the collapse energy in the normalization of Donadi and of Figurato and others over ours
+   heat:1                       = 1\times 10^{-32}       (1.0992683411765367e-32)
+   heat:5                       = 1\times 10^{-30}       (1.3740854264706713e-30)
+   heat:450                     = 1\times 10^{-24}       (1.0017082758971192e-24)
+   heat that the rule puts into any matter, W/kg: 3 G hbar / (2 R0^3)
+   warm:450                     = 1\times 10^{-10}       (1.042137662223657e-10)
+   the same at KATRIN's limit as the warming of water over the age of the universe, K
+   radcut:450                   = 9\times 10^{-9}        (8.645809450091727e-09)
+   radiation goes as 1/R0^3: at KATRIN's limit it is at most this fraction of what the detectors exclude
+   nucleonblur                  = 1.3\times 10^{-15}     (1.3214098527942297e-15)
+   clusterothers:nucleon        = 20                     (20.282983853744334)
+   clusterothers:min            = 2143                   (2143.1299993748903)
+   clusterothers:ours           = 1\times 10^{7}         (10331793.271076106)
+   bosebody:nucleon             = 0.02                   (0.01758089401710796)
+   bosebody:min                 = 0.02                   (0.017597854501437526)
+   bosebody:ours                = 0.3                    (0.26039986705147444)
+   a water ball with the mass of the largest cluster (years) and of the proposal (seconds), places far apart, for the blur of
+   a nucleon's Compton wavelength, for the smallest blur the radiation searches allow, and for ours at 5 meV
+   atom:ours                    = 4\times 10^{15}        (4375904527837510.5)
+   caesium atom in places 1.9 um apart, ours at 5 meV, years
+   plate:mass                   = 4.6\times 10^{-14}     (4.6060391923012326e-14)
+   plate:ours0                  = 0.07                   (0.0673423052402822)
+   plate:theirs0                = 0.003                  (0.00267946518954854)
+   plate:theirs100              = 0.004                  (0.004402866544980826)
+   plate:ours100                = 0.1                    (0.11065610553958431)
+   the graphene plate of Figurato and others (246 um wide, places 4 widths apart), seconds until it settles:
+   ours at a vanishing blur (0.1 um), theirs there, theirs at a blur of 1e-4 m, ours at 1e-4 m
+   plate:gauss100               = 0.008                  (0.007667661200910336)
+   plate:gaussR                 = 1.3\times 10^{-4}      (0.00012922487080173646)
+   the same plate with their factor and their Gaussian blur: seconds at 1e-4 m, and the blur in metres at which it needs 0.01 s
+   drop:R                       = 1.3                    (1.2710351285409807)
+   drop:m                       = 0.08                   (0.07762451875146355)
+   a water drop 25 um across in places 100 um apart settles within 0.01 s up to this blur (mm), so down to this neutrino mass (meV)
+M. What the rule leaves unchanged and what it changes
+   checkMoments                 = 5\times 10^{-5}        (4.562827383018202e-05)
+   largest gap in d<x>/dt = <p>/m, d<p>/dt = -<V'> and in the growth of <p^2>, for a density matrix on a line in an anharmonic force
+   checkPath                    = 1\times 10^{-12}       (1.06988029546784e-12)
+   harmonic force: largest gap between the mean path with and without the rule
+   ceil:copper                  = 10^{-11}               (1e-11)
+   ceilR:copper                 = 1\times 10^{-11}       (1.0182577272669092e-11)
+   ceil:neptune                 = 2\times 10^{-11}       (2e-11)
+   ceilR:neptune                = 8\times 10^{-12}       (8.081916937191198e-12)
+   ceil:neutronstar             = 10^{-7}                (1e-07)
+   ceilR:neutronstar            = 5\times 10^{-13}       (4.726333696622013e-13)
+   measured powers per kilogram (W/kg), and the smearing length of the even ball below which the rule would exceed them (m)
+   lisa                         = 3.5\times 10^{-20}     (3.480795389397021e-20)
+   lisameas                     = 1.74\times 10^{-15}    (1.74e-15)
+   lisaratio                    = 50\,000                (49988.57460281285)
+   noise of the relative acceleration of the two cubes of LISA Pathfinder by the rule, measured, and the ratio (m s^-2 / sqrt Hz)
+   noise:5                      = 1\times 10^{-15}       (1.3535560209909657e-15)
+   the same for one body small against R0, whatever its mass, at 5 meV
+   spreadneutron                = 6\times 10^{-16}       (5.525869316166303e-16)
+   extra spread of the position of any small body after 1 s of free flight, m, at 5 meV
+   mc:1                         = 1\times 10^{-18}       (1.1908673120650434e-18)
+   mc:5                         = 2\times 10^{-18}       (2.0363544593147558e-18)
+   mc:450                       = 9\times 10^{-18}       (9.125728539645995e-18)
+   mcu:5                        = 1\times 10^{9}         (1226321317.8351672)
+   mcratio:5                    = 7\,000                 (7129.775103692832)
+   border mass (2 m_P^2 m_nu)^(1/3) in kg at 1, 5, 450 meV; at 5 meV in atomic mass units; and over the mass of the largest cluster
+   sigma:5                      = 34                     (33.63771618954479)
+   width in nm beyond which a free crystal of 1e-14 kg loses coherence before it can spread, 5 meV
+   mcradius:5                   = 79                     (78.62999635992348)
+   radius in nm of a water ball of that mass at 5 meV
+   widthatborder                = 1.1                    (1.1406068035268098)
+   width of a free packet at the border mass over R0, by the full formula (1 by the formula for small widths)
+   ownsize:5                    = 3\times 10^{-16}       (3.3472785315655533e-16)
+   ownradius:5                  = 0.4                    (0.43072599302862397)
+   ownsize:450                  = 2\times 10^{-17}       (1.8118570336437403e-17)
+   ownradius:450                = 0.2                    (0.16293401981865593)
+   mass (kg) and radius (um) of the water ball whose free packet is as wide as its own radius, at 5 and at 450 meV
+C. Two places each: largest distance of the nearest places at which gravity can entangle
+   in units of R0 for the ball and of sigma for the Gaussian; limits of vanishing or of endless steps
+   Even ball, plain pull
+   ballplain:line               = 1.2661                 (1.266145246913069)
+   ballplain:side               = 1.0386                 (1.0385893627184246)
+   ballplain:sidefar            = 1.1377                 (1.1377473995095795)
+   ballplain:mid                = 1.4126                 (1.4126124387375933)
+   Even ball, pull blurred too
+   ballblur:line                = 0.26236                (0.2623559874861494)
+   ballblur:side                = 0.52892                (0.5289195186304766)
+   ballblur:sidefar             = 1.0699                 (1.0698960866665261)
+   ballblur:mid                 = 1.2507                 (1.2506917429443971)
+   Gaussian blur, pull blurred too
+   gaussblur:line               = 0.850872               (0.850872256263158)
+   gaussblur:side               = 1.54713                (1.5471339642147415)
+   gaussblur:sidefar            = 2.210928               (2.210927620647473)
+   gaussblur:mid                = 2.73807                (2.738072730583488)
+   the middle arrangement with a step (between the two places in the middle) of 0.05, 0.1, 0.25, 0.5 R0 (even ball, plain pull)
+   midstep005                   = 1.396                  (1.3955006232002876)
+   midstep010                   = 1.379                  (1.3788008496208446)
+   midstep025                   = 1.331                  (1.3311148228240455)
+   midstep050                   = 1.259                  (1.25946362964999)
+   wave                         = 18.1                   (18.129440567308777)
+   a wave on both sheets entangles them if it is longer than this many times the distance (4 pi / ln 2)
+   plates                       = 0.293                  (0.2928932188134523)
+   two wide thin plates whose places interleave: limiting distance over the step, by our condition; Layton and Panella give 1 - 1/sqrt 2
+T. The theorem against full density matrices, random arrangements of 2 to 4 places for each body, three kernels
+   thm:n                        = 300                    (300.0)
+   arrangements for which the condition holds, and as many for which it fails
+   thm:moved                    = 60                     (60.0)
+   arrangements for which it holds, with random motion of each body between its places and random noise of its own
+   condition holds: lowest number of the partial transpose over all starts and times 1.6e-16
+   the same with motion 4.1e-07
+   condition fails: every arrangement gets a negative number at a short time; the one nearest to zero -6.6e-08
+   thm:tol                      = 1\times 10^{-13}       (1e-13)
+   the largest negative number that rounding is allowed to make in the first two tests
+D. How fast things settle, against the mass of the lightest neutrino
+   R:0p1                        = 987                    (986.6349016919822)
+   line:0p1                     = 1249                   (1249.2230912158464)
+   best:0p1                     = 1394                   (1393.7327346227491)
+   crystal:0p1                  = 536                    (536.4834907316475)
+   droplet:0p1                  = 74                     (74.04039249303746)
+   R:0p5                        = 197                    (197.32698033839645)
+   line:0p5                     = 250                    (249.84461824316926)
+   best:0p5                     = 279                    (278.74654692454976)
+   crystal:0p5                  = 7.1                    (7.059505470881849)
+   droplet:0p5                  = 15                     (14.80826009293998)
+   pointer:0p5                  = 3\times 10^{-10}       (2.7052754363467943e-10)
+   cluster:0p5                  = 1\times 10^{8}         (103317930.5453215)
+   clusterclose:0p5             = 5\times 10^{14}        (545828935654527.94)
+   R:1                          = 98.7                   (98.66349016919823)
+   line:1                       = 125                    (124.92230912158463)
+   best:1                       = 139                    (139.37327346227488)
+   crystal:1                    = 1.9                    (1.9358425644487165)
+   droplet:1                    = 7.4                    (7.404413365150607)
+   pointer:1                    = 1\times 10^{-10}       (1.4977443049005636e-10)
+   cluster:1                    = 5\times 10^{7}         (51658965.30434922)
+   clusterclose:1               = 7\times 10^{13}        (68228616956815.99)
+   R:2                          = 49.3                   (49.33174508459911)
+   line:2                       = 62.5                   (62.461154560792316)
+   best:2                       = 69.7                   (69.68663673113744)
+   crystal:2                    = 0.78                   (0.7775343588835337)
+   droplet:2                    = 3.7                    (3.702770772827516)
+   R:5                          = 19.7                   (19.732698033839643)
+   line:5                       = 25.0                   (24.984461824316924)
+   best:5                       = 27.9                   (27.87465469245498)
+   crystal:5                    = 0.28                   (0.27840509130839686)
+   droplet:5                    = 1.5                    (1.482664889577583)
+   pointer:5                    = 8\times 10^{-11}       (8.278307271522845e-11)
+   cluster:5                    = 1\times 10^{7}         (10331793.263675792)
+   clusterclose:5               = 5\times 10^{11}        (545828935654.5277)
+   R:10                         = 9.87                   (9.866349016919822)
+   line:10                      = 12.5                   (12.492230912158462)
+   best:10                      = 13.9                   (13.93732734622749)
+   crystal:10                   = 0.13                   (0.13485981734798455)
+   droplet:10                   = 0.74                   (0.7440408196855908)
+   R:30                         = 3.29                   (3.2887830056399414)
+   line:30                      = 4.16                   (4.1640769707194885)
+   best:30                      = 4.65                   (4.64577578207583)
+   crystal:30                   = 0.045                  (0.04521253922565405)
+   droplet:30                   = 0.26                   (0.2569703524586245)
+   pointer:30                   = 8\times 10^{-11}       (7.911818093631256e-11)
+   cluster:30                   = 2\times 10^{6}         (1721966.776244839)
+   clusterclose:30              = 3\times 10^{9}         (2566346756.044793)
+   R:450                        = 0.219                  (0.21925220037599605)
+   line:450                     = 0.278                  (0.27760513138129916)
+   best:450                     = 0.310                  (0.309718385471722)
+   crystal:450                  = 0.012                  (0.011949121424119595)
+   droplet:450                  = 0.077                  (0.0766948528635872)
+   crystal: 1e-14 kg, radius 0.88 um, places 250 um apart; droplet: water, radius 1 um, places far apart (1 m)
+   pointer: 1e-9 kg, radius 60 um, far apart, seconds; cluster: 170 000 u, radius 4 nm, far apart, years; clusterclose: the same in places 133 nm apart, as in the experiment
+   clusterflight                = 12                     (12.2875)
+   estimate of the flight time of that cluster, ms
+   crystalradius                = 0.88                   (0.8802670561939338)
+   radius of a ball of diamond (3500 kg/m^3) of 1e-14 kg, um
+   smallstep:1                  = 1.7\times 10^{5}       (172978.70331536877)
+   smallstep:5                  = 1384                   (1383.8296265229494)
+   the droplet of 1 um radius in places 1 um apart, seconds (formula for small steps)
+I. Interference experiments: how long the superposition was held, and how long it would last by the rule
+   I:life5:0                    = 4\times 10^{13}        (39535626833525.96)
+   I:life450:0                  = 4\times 10^{11}        (439240096923.8018)
+   I:loss:0                     = 1\times 10^{-19}       (1.0100016653838539e-19)
+   I:life5:1                    = 5\times 10^{15}        (4539774134085447.0)
+   I:life450:1                  = 2\times 10^{11}        (207806128358.67682)
+   I:loss:1                     = 1\times 10^{-17}       (1.0674209487958099e-17)
+   I:life5:2                    = 4\times 10^{13}        (38679145600558.51)
+   I:life450:2                  = 9\times 10^{7}         (93043305.3337267)
+   I:loss:2                     = 8\times 10^{-19}       (8.412166422926942e-19)
+   I:life5:3                    = 6\times 10^{12}        (5528044224230.411)
+   I:life450:3                  = 1\times 10^{7}         (13297799.076668011)
+   I:loss:3                     = 2\times 10^{-17}       (1.787217999271854e-17)
+   I:life5:4                    = 5\times 10^{11}        (534560155190.9339)
+   I:life450:4                  = 9\times 10^{5}         (943394.2673533347)
+   I:loss:4                     = 4\times 10^{-16}       (4.131501468691624e-16)
+   lifetime by the rule in years at 5 and at 450 meV, and the largest share of the contrast that the rule can take away (at 450 meV)
+   clustermass                  = 3\times 10^{-22}       (2.8561271985424e-22)
+   mass of the largest cluster, kg
+   cat                          = 3\times 10^{7}         (28025277.76124578)
+   the vibrating sapphire crystal of Bild and others: 16.2 ug, 2.1e-18 m, 3980 kg/m^3: least lifetime in years
+   weigh                        = 1.3                    (1.2991092211829083)
+   mass of the lightest neutrino in meV if a small body of 1e-14 kg in positions far apart loses its coherence after 1 s
+   borderproduct                = 139                    (139.37327346227488)
+   borderhalf                   = 0.706                  (0.7063062193688029)
+   two positions each entangle at most up to this many micrometres divided by the neutrino mass in meV; and the same number in units of hbar/(m c)
+E. The proposal of Bose and others: 1e-14 kg, steps of 250 um, centres 450 um apart, 2.5 s
+   boseR:line                   = 270                    (270.0477341982962)
+   boseM:line                   = 0.37                   (0.3653557415029062)
+   boseR:side                   = 421                    (421.13069675936475)
+   boseM:side                   = 0.23                   (0.2342823520783972)
+   boseR:near                   = 195                    (194.62576467323524)
+   boseM:near                   = 0.51                   (0.5069395120160386)
+   boseR:lineblur               = 1482                   (1481.8852374089015)
+   boseM:lineblur               = 0.067                  (0.06657971054608305)
+   blur in micrometres above which gravity entangles there, and the mass of the lightest neutrino in meV below which
+   line: as proposed; side: steps side by side, centres 450 um apart; near: side by side, nearest places 200 um apart as in the proposal
+   boseNoRule                   = -0.078                 (-0.07816173066179967)
+   boseNoRuleNear               = -0.15                  (-0.14628309361295405)
+   the same number without the rule for the proposal in line, and for steps side by side with the nearest places 200 um apart
+   lowest number of the partial transpose after 2.5 s (below zero: entangled): 0.05 meV -0.07781; 0.1 meV -0.07549; 0.2 meV -0.05945; 0.3 meV -0.02622; 0.4 meV +0.01486; 0.5 meV +0.02854; 1 meV +0.13395; 5 meV +0.24994
+   boseMtime                    = 0.364                  (0.36398117605093927)
+   the mass at which that number is zero after 2.5 s, by the full matrix and not by the criterion
+   boseSingle                   = 0.85                   (0.84854623816682)
+   the mass in meV at which one of these crystals alone settles after just 2.5 s
+   closest200                   = 0.70                   (0.6968663673113745)
+   below this mass in meV two places each can entangle at all when nothing comes closer than 200 um (best arrangement)
+   newton:m                     = 3.8                    (3.79474962189224)
+   mass in meV at which the blurred pull starts to differ from 1/r at 52 um, 2 R0 = 52 um
+   newton:share                 = 1.7                    (1.6744868030840667)
+   newton:R                     = 71                     (71.45248069016618)
+   newton:mlimit                = 1.4                    (1.3808266587275677)
+   blurred pull between two flat plates 52 um apart: percent of the force that may be missing (from the published limit on a range of
+   27 um), the blur in um at which the even ball takes away as much, and the mass in meV below which the blur is larger
+   newton:1                     = 197                    (197.32698033839645)
+   2 R0 in um at 1 meV
+   bosePhase                    = 0.79                   (0.7911149212894241)
+   phase of the nearest pair after 2.5 s, in radians
+F. Two wide discs facing each other, much farther apart than the blur
+   disc:1                       = 14.8                   (14.779772765191868)
+   disc:0                       = 22.7                   (22.685105186976447)
+   disc:2                       = 22.7                   (22.685096872419827)
+   width over distance needed in the sectors m = 1 (the first to entangle), 0 and 2
+H. Many places in line, the first mass left of the second, even ball: largest distance of the nearest places
+   row:plain                    = 1.57                   (1.5712890625000002)
+   rows of single places, 16 blurs long, 0.1 blurs apart, by the condition of the theorem itself
+     dense lines, cells 0.2 blurs, length 1e+04 blurs: 1.8447
+     dense lines, cells 0.1 blurs, length 1e+02 blurs: 1.7724
+     dense lines, cells 0.1 blurs, length 1e+03 blurs: 1.8328
+     dense lines, cells 0.1 blurs, length 1e+04 blurs: 1.8447
+     dense lines, cells 0.1 blurs, length 1e+06 blurs: 1.8469
+   line100:plain                = 1.77                   (1.7724044799804688)
+   lines:plain                  = 1.847                  (1.8469200134277344)
+   dense lines, a million blurs long; a hundred times longer changes it by less than 0.0002
+   row:blur                     = 1.23                   (1.22646484375)
+   rows of single places, 16 blurs long, 0.1 blurs apart, by the condition of the theorem itself
+     dense lines, cells 0.2 blurs, length 1e+04 blurs: 1.8201
+     dense lines, cells 0.1 blurs, length 1e+02 blurs: 1.7067
+     dense lines, cells 0.1 blurs, length 1e+03 blurs: 1.8034
+     dense lines, cells 0.1 blurs, length 1e+04 blurs: 1.8202
+     dense lines, cells 0.1 blurs, length 1e+06 blurs: 1.8232
+   line100:blur                 = 1.71                   (1.7067359924316405)
+   lines:blur                   = 1.823                  (1.82320556640625)
+   dense lines, a million blurs long; a hundred times longer changes it by less than 0.0002
+S. Search over all arrangements of two places for each body: random shapes, the best improved (Nelder-Mead)
+   search:ballplain             = 1.411                  (1.4111090916595075)
+   best of 8000 shapes; steps of the two bodies over the distance of the nearest places: 0.0011 and 2.001 (the middle arrangement has 0 and 2)
+   search:ballblur              = 1.250                  (1.2497008778723733)
+   best of 8000 shapes; steps of the two bodies over the distance of the nearest places: 0.0024 and 2.002 (the middle arrangement has 0 and 2)
+   search:gaussblur             = 2.736                  (2.7363247495230185)
+   best of 8000 shapes; steps of the two bodies over the distance of the nearest places: 0.0011 and 2.001 (the middle arrangement has 0 and 2)
+   search:n                     = 8000                   (8000.0)
+W. Two discs of places at any distance, pattern cos(phi): the smallest width that is enough, in blurs
+   discwidth:1p5                = 10.9                   (10.878975075648956)
+   discwidth:2                  = 18.6                   (18.64512685784947)
+   discwidth:5                  = 63.0                   (62.97191073190072)

@@ -1,0 +1,140 @@
+\section{The model and its smearing length}\label{sec:rule}
+
+\Secs{sec:master}{sec:needs} state the model of Di\'osi and Penrose and are not ours.
+\Sec{sec:length} adds one postulate to it: the length that the model leaves open is set by the lightest neutrino.
+\Sec{sec:weak} lists what is weak about that postulate.
+
+\subsection{The master equation}\label{sec:master}
+
+Let $\rho$ be the density matrix of a set of masses, that is, the matrix that holds the probabilities of all
+their positions on its diagonal and, off the diagonal, the coherences between different positions. Let $H$ be the
+Hamiltonian, including the Newtonian attraction between the bodies, and let $\hat\mu(\vx)$ be the operator of the mass
+density at the point $\vx$. The model adds one term to the Schr\"odinger evolution
+\cite{Diosi1987,TilloyDiosi2017}:
+\begin{equation}\label{eq:master}
+  \frac{\dd\rho}{\dd t} = -\frac{\ii}{\hb}\comm{H}{\rho}
+  - \frac{G}{2\hb}\iint\frac{\comm{\hat\mu(\vx)}{\comm{\hat\mu(\vy)}{\rho}}}{\abs{\vx-\vy}}\;\dd^3x\,\dd^3y .
+\end{equation}
+Take a body that is in a superposition of two positions, with the mass densities $\mu_1$ and $\mu_2$. In
+that pair of states each commutator brings down the difference $\Delta\mu=\mu_1-\mu_2$, so the coherence
+$\rho_{12}$ falls off as $\ee^{-t/\tau}$ with the lifetime
+\begin{equation}\label{eq:tau}
+  \tau = \frac{\hb}{\EG}, \qquad
+  \EG = \frac G2\iint\frac{\Delta\mu(\vx)\,\Delta\mu(\vy)}{\abs{\vx-\vy}}\;\dd^3x\,\dd^3y .
+\end{equation}
+In words, $\EG$ is the gravitational self-energy of the difference of the two mass distributions, and the
+superposition ends once the time $\hb/\EG$ has passed. Light bodies have a tiny $\EG$ and stay in superposition
+practically for ever; heavy ones lose it at once. We say that a superposition \emph{decays} when its coherence is lost, and we call $\tau$ its \emph{lifetime}.
+
+Di\'osi found \Eq{eq:master} in 1987 \cite{Diosi1987}. Penrose reached the same expression, apart from its factor, by another road, from the
+conflict between a superposition of two geometries and one common time \cite{Penrose1996}. Tilloy and
+Di\'osi showed later that Newtonian gravity sourced by a continuously measured mass density needs at least a certain
+amount of decoherence, and that the least amount is exactly this term with exactly this factor $G/2$
+\cite{TilloyDiosi2017}. That is the reason for the factor used here. It is not the only one in use. The
+tests of Refs.~\cite{Donadi2021,Figurato2024} take a collapse energy that is $8\pi=\val{eightpi}$ times larger, with $4\pi G$ in place of $G/2$ as in Penrose's paper of 1996 \cite{Penrose1996}, and the
+first of them lists the different factors that Penrose himself has used. Every limit quoted from others
+therefore has to be read together with its factor.
+
+\emph{Its place among the laws of physics.} The equations of motion of all other papers of this series follow from one action. \Eq{eq:master} does not, and it cannot: the evolution that belongs to an action is unitary, and a unitary evolution keeps every superposition.
+So the new term stands beside those laws as a separate assumption. Only the Newtonian attraction in $H$ belongs to them; it is the low-energy limit of Einstein's theory.
+
+\subsection{Why the model needs a length}\label{sec:needs}
+
+For point masses the integral in \Eq{eq:tau} is infinite, so the mass density has to be smeared over some
+length $\Rz$. The smearing is not a detail. It decides how fast superpositions of small bodies decay, and it also decides how much
+heat and radiation the new term produces, because a term that destroys coherences also shakes the
+particles. We smear the density of each particle evenly over a ball of radius $\Rz$, as Di\'osi did for the first
+version of the model \cite{Bahrami2014}. A body much smaller than $\Rz$ then acts like one even ball of that
+radius. For two such balls of unit mass whose centres are $r\Rz$ apart, the energy of attraction in units of
+$G/\Rz$ is $-\Ub(r)$, with
+\begin{equation}\label{eq:U}
+  \Ub(r) = \begin{cases}
+   \dfrac65-\dfrac{r^2}{2}+\dfrac{3r^3}{16}-\dfrac{r^5}{160}, & r\le 2,\\[2mm]
+   \dfrac1r, & r\ge2 . \end{cases}
+\end{equation}
+This is a standard integral of electrostatics; the program confirms it against a Fourier integral to
+\val{checkUball}. Beyond two radii the balls no longer overlap and attract like points: this is Newton's $1/r$. We call $\Ub$ the
+\emph{smeared pair energy}. For a small body of mass $m$ in two positions a distance $d$ apart, \Eq{eq:tau} becomes
+\begin{equation}\label{eq:EGsmall}
+  \EG = \frac{Gm^2}{\Rz}\,\bigl[\Ub(0)-\Ub(d/\Rz)\bigr]
+  \;\simeq\;\begin{cases} \dfrac{Gm^2d^2}{2\Rz^3}, & d\ll\Rz,\\[3mm]
+  \dfrac{6}{5}\,\dfrac{Gm^2}{\Rz}, & d\gg\Rz .\end{cases}
+\end{equation}
+Two features matter later, and \Fig{fig:twoplaces} shows both. Positions much closer together than $\Rz$ hardly count as different, because $\EG$
+falls with the square of their distance. And for positions far apart the lifetime no longer depends on how far. So the smearing length
+decides what counts as two positions.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{twoplaces}
+\caption{What counts as two positions. Above: a small body in two positions, each drawn as its smeared ball of radius $\Rz$. Below: the energy
+$\EG$ of the difference, \Eq{eq:EGsmall}. What to see: while the balls nearly cover each other, there is almost no difference and the superposition lasts long. Once they are
+apart, a larger distance changes little.}
+\label{fig:twoplaces}
+\end{figure}
+
+\subsection{The postulate: the lightest neutrino sets the length}\label{sec:length}
+
+The added postulate of this paper is \status{added postulate}
+\begin{equation}\label{eq:rule}
+  \boxed{\;\Rz=\frac{\hb}{2\,\mnu\,c}=\val{Rcoef}\um\times\frac{1\meV}{\mnu c^2}\;}
+\end{equation}
+where $\mnu$ is the mass of the lightest neutrino, more generally of the lightest massive fermion with spin $\tfrac12$. By Proposition~\ref{prop:spread} the frame-independent centre of that particle is never sharper than this, in any state. The mass of the lightest neutrino is not known. Everything below is therefore given as a function of $\mnu$,
+and no value of $\mnu$ is assumed. \Fig{fig:place} compares the length with that of other particles.
+
+The reason for this choice is a picture and not a derivation, and we want to say so plainly \status{interpretation}.
+A superposition of two positions is a superposition of two slightly different geometries, and in each of them time
+runs a little differently. Penrose argues that this difference cannot last, because quantum mechanics needs one
+common time \cite{Penrose1996}. Now suppose that one common time means what all clocks can agree on. The
+simplest clock is a single particle with mass and spin: its phase rotates at the rate $mc^2/\hb$. The lightest one
+ticks most slowly, and the smallest spread of its centre is the largest, $\hb/(2\mnu c)$. It is the coarsest clock
+there is. A difference between two mass distributions that this clock cannot resolve is then no difference in the
+time that all clocks share, and it should not count in $\EG$. That is what a smearing over $\hb/(2\mnu c)$ does.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{place}
+\caption{Left: a particle with spin. Its frame-independent centre is spread by more than $\hb/(2mc)$. Right: this length for
+a proton, an electron and the lightest neutrino, whose mass is not known. What to see: the lighter the particle, the wider the spread, and
+of the three only the neutrino is outside the range that the searches for radiation exclude for the smearing length (\Sec{sec:heat}).}
+\label{fig:place}
+\end{figure}
+
+The picture also says which particles do not count. A massless particle such as the photon has no
+state of rest, so it has neither a rest-frame clock rate nor the position of \Eq{eq:complexplace}. For a light particle
+without spin the three centres of \Eq{eq:centres} are one, its components commute, and there is no smallest
+spread. A light massive particle with spin 1 would have one; that it does not count is part of the postulate and is not
+argued for.
+
+\subsection{What is weak about it}\label{sec:weak}
+
+\begin{itemize}
+\item \emph{The step from the picture to the postulate.} The picture does not say why the lightest kind of clock should
+matter where none of its kind is near, or why its smallest length should hold for every body, however heavy and
+however composite. The postulate assumes both \status{assumption}.
+\item \emph{The factor and the shape.} The factor $\tfrac12$ in \Eq{eq:rule} comes from the spin $\hb/2$ through
+\Eq{eq:sumbound}. There it is the least root mean square distance from the centre, and the postulate makes it the radius of an even ball. A ball whose points
+have that root mean square distance would have a radius \val{ballrms} times as large. A multiple such as
+$\hb/(\mnu c)$, or a Gaussian in place of the even ball, would serve the picture as well. All distances and
+times in this paper move with that choice; \Tab{tab:arrangements} shows by how much for the shape.
+\item \emph{Which position is meant.} The limit $\hb/(2mc)$ belongs to the frame-independent centre alone. With the position
+operator of Newton and Wigner, or with the centre of energy, a single neutrino could be sharper (\Sec{sec:sharp}). A clock that all observers share should not
+depend on one of them, and the electromagnetic field, too, finds the particle at this centre (\Sec{sec:charge}); but it remains a choice.
+\item \emph{A lower bound is not a size.} Slow neutrinos are spread much wider than $\hb/(2\mnu c)$. The postulate takes the least spread that the particle can have
+in any state, and not the spread that some neutrino has \status{assumption}.
+\item \emph{A lighter particle would take over.} If a sterile neutrino lighter than the three known ones exists, it
+sets $\Rz$. The postulate therefore speaks about the lightest particle of its kind that there is, and not about the
+lightest one that we know.
+\item \emph{A massless lightest neutrino ends it.} Oscillations fix only the differences of the squared masses
+\cite{Nufit2024}, so they allow the lightest neutrino to be massless. Then $\Rz$ is infinite, $\EG$ is zero and no superposition ever decays. The postulate needs $\mnu>0$, and
+\Sec{sec:limits} says how large it has to be to be of use.
+\item \emph{Slow bodies only.} \Eq{eq:master} belongs to Newtonian gravity and has one time for all of space. We
+have no form of it that respects the light cone at every step. Attempts at Lorentz-invariant models of
+this kind exist, with open problems that their author names \cite{QuandtWiese2009}.
+\item \emph{Energy is not exactly conserved.} \Sec{sec:heat} gives the size of the effect and compares it with measurements.
+\end{itemize}
+
+What would refute the postulate is collected in \Sec{sec:against}. The closest earlier proposal that we know is to set the
+smearing length by the Compton wavelength of a \emph{nucleon}, the choice that Di\'osi made first; Bahrami, Smirne and Bassi
+discuss why it is natural and why it fails, since so small a length heats matter far too much \cite{Bahrami2014}.
+We did not find the neutrino used in this role, in a search made on 29 December 2026.

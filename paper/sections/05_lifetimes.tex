@@ -1,0 +1,146 @@
+\section{Lifetimes of superpositions}\label{sec:settling}
+
+\subsection{The lifetime as a function of the neutrino mass}\label{sec:lifetimes}
+
+With $\Rz=\hb/(2\mnu c)$, \Eqs{eq:tau}{eq:EGsmall} give the lifetime of a superposition of a body that is small against $\Rz$ and has the mass $m$:
+\begin{equation}\label{eq:lifetime}
+  \tau=\frac{5\,\hb^2}{12\,G\,c\,m^2\,\mnu}\quad(d\gg\Rz),\qquad\qquad
+  \tau=\frac{\hb^4}{4\,G\,c^3\,m^2d^2\,\mnu^3}\quad(d\ll\Rz) .
+\end{equation}
+In between the full formula holds \status{derived from the postulate}. In the limit $G\to0$ or $\mnu\to0$ both are infinite, and ordinary quantum mechanics is back. The first form can be turned around. A body whose superposition of two far positions is seen to decay by itself after the time $\tau$ weighs the lightest neutrino:
+\begin{equation}\label{eq:weigh}
+  \mnu=\frac{5\,\hb^2}{12\,G\,c\,m^2\,\tau} .
+\end{equation}
+For $m=10^{-14}$\,kg and $\tau=1$\,s this is \val{weigh}\meV. Longer life than \Eq{eq:lifetime} allows at the true $\mnu$ refutes the postulate.
+
+What an experiment sees is the contrast $\mathcal C$ of interference fringes. If the distance $d(t)$ of the two positions changes during the flight, the contrast falls from its value $\mathcal C_0$ without the new term to
+\begin{equation}\label{eq:contrast}
+  \mathcal C=\mathcal C_0\,\exp\Bigl[-\frac1\hb\int\EG\bigl(d(t)\bigr)\,\dd t\Bigr] .
+\end{equation}
+If the paths open and close evenly over the time $T$ and stay closer than $\Rz$, the exponent is $T/3\tau$, with $\tau$ at the largest distance.
+
+\subsection{Limits on the smearing length from both sides}\label{sec:limits}
+
+The only unknown is the mass of the lightest neutrino, and limits on the smearing length become limits on
+that mass. \Fig{fig:blur} shows them.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{blur}
+\caption{The smearing length of \Eq{eq:rule} against the mass of the lightest neutrino. Grey: excluded by the search for
+radiation \cite{Curceanu2026} and by KATRIN \cite{Katrin2025}. The two broken lines mark lengths above which something
+that the eye can see would stay in superposition for longer than the eye needs to notice. They depend on the object and on the
+normalization, as the text explains, and they exclude nothing.}
+\label{fig:blur}
+\end{figure}
+
+\emph{From below.} The search for radiation demands $\Rz>\val{blurmin}$\,m \cite{Curceanu2026}. KATRIN finds a
+neutrino mass below \val{KATRINmeV}\meV{} at 90\,\% confidence \cite{Katrin2025}. The number is a weighted mean over the
+three neutrinos, so the lightest one is not heavier than that, and \Eq{eq:rule} gives $\Rz\ge\val{Rkatrin}\um$. That is
+\val{RkatrinOverLimit} times the lower limit, so the postulate cannot come into conflict with the search for radiation.
+Cosmology is stricter but leans on a model. With the standard model of cosmology the DESI survey finds a lightest neutrino below $\val{DESImeV}\meV$ at 95\,\%, which
+would mean $\Rz>\val{Rdesi}\um$. If the dark energy may change with time, the same data allow a sum of the three masses of $0.16$ in place of $0.064$\,eV
+\cite{Desi2025}. The falling dark energy of paper~6 of this series does not open that room, since its pressure never lies below minus its energy density.
+We use KATRIN's number, which does not depend on this. Paper~3 of the series calculates the lightest neutrino in a model of its own. It finds $\val{pthree:main}\meV$ in its main solution, and \val{pthree:a} to \val{pthree:b} or \val{pthree:c} to \val{pthree:d}\meV{} in all of them; the gap between the two ranges is not safe. With these masses $\Rz$ would be $\val{pthreeR:main}\um$, and \val{pthreeR:lo} to $\val{pthreeR:hi}\um$ in all. The sum of the three masses there, \val{pthree:sumlo} to $\val{pthree:sumhi}\meV$, lies above the newest limit for a constant dark energy, $\val{DESInew}\meV$ at 95\,\%
+\cite{Desi2026nu}. Nothing in this paper rests on these numbers.
+
+\emph{From above.} If the smearing length is too large, superpositions of even large bodies decay slowly, and the model loses its purpose, which is
+to explain why we never see such bodies in two positions. Figurato and others ask for the largest length at which the superposition of a flat square of
+graphene still decays within $0.01$\,s, the resolving time of the eye. They find about $\val{blurmax}$\,m and
+say themselves that the demand is to some degree arbitrary \cite{Figurato2024}. Taken at face value, it would ask
+for $\mnu$ above about \val{mAtBlurMax}\meV.
+
+This limit does not carry over to our model as it stands, for two reasons. The first speaks against us.
+Their collapse energy is \val{eightpi} times ours (\Sec{sec:master}). With the factor $G/2$ of
+\Eq{eq:master} their square, $246\um$ wide and in two positions four widths apart, needs \val{plate:ours0}\,s even
+without any smearing, so it misses their demand for every $\Rz$ \status{calculated}. With their factor and their Gaussian smearing our program gives
+\val{plate:theirs0}\,s without smearing, \val{plate:gauss100}\,s at $\val{blurmax}$\,m and the demanded $0.01$\,s at $\val{plate:gaussR}$\,m, so it confirms
+their number. The second reason works for us. A
+sheet one atom thick is an unusually light thing to be seen. A water drop of $25\um$ across, about the
+smallest width that they give for the eye, in positions $100\um$ apart meets their demand up to
+$\Rz=\val{drop:R}$\,mm. That asks only for $\mnu$ above \val{drop:m}\meV{} \status{calculated}. So the upper limit is soft by
+more than a factor of ten, and we use it only as a warning. For a lightest neutrino far below $0.1\meV$ the model would no
+longer do its work.
+
+\subsection{Interference experiments}\label{sec:interference}
+
+\Fig{fig:interference} and \Tab{tab:interference} compare \Eq{eq:lifetime} with five experiments that have held matter in two positions: rubidium atoms on two paths up to 16\,cm apart \cite{Asenbaum2016}, a caesium atom kept in two positions for 70\,s \cite{Panda2024}, organic molecules of 10\,123 \cite{Eibenberger2013} and about 27\,000
+atomic mass units \cite{Fein2019}, and clusters of sodium of about 172\,000 \cite{Pedalino2026}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{interference}
+\caption{Five interference experiments. Dots: how long the superposition was held. Bars: its lifetime by \Eq{eq:lifetime}, for the mass and the distance of that experiment, for a lightest neutrino from 0.1 to 450\meV. Diamonds and crosses: the lifetime for two other smearing lengths, the shortest one that the radiation searches allow and the Compton wavelength of a nucleon. Each dot has to lie below the true lifetime. What to see: all do, by
+fifteen powers of ten or more for our length.}
+\label{fig:interference}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{The same five experiments. The last column is the largest share of the contrast that the model can take away, at $\mnu=450\meV$. A star marks a time that is our estimate from the published lengths and speeds. No contrast is given for the first.}
+\label{tab:interference}
+\begin{tabular}{@{}lrllllll@{}}
+\toprule
+ & Mass & Dis- & Time & Contrast & \multicolumn{2}{l}{Lifetime (years)} & Loss\\
+Experiment & (u) & tance & held & (\%) & 5\meV & 450\meV & below\\
+\midrule
+\tablebody{interference}
+\bottomrule
+\end{tabular}
+\end{table}
+
+The largest loss of contrast that the model could cause in any of them is $\val{I:loss:4}$, while the contrasts are measured to a few parts in a hundred at best. The heaviest object that has been put into a superposition of motions is a vibrating crystal of sapphire. Its moving mass is 16 micrograms, but its two states of motion are only $2\times10^{-18}$\,m apart \cite{Bild2023}. Even without any smearing such a state would live $\val{cat}$ years by the model, and it was watched for
+microseconds.
+
+So nothing measured is disturbed, and no measurement tells the models apart yet: ordinary quantum mechanics, in which a superposition never ends by itself, fits all of this as well as ours does. \Fig{fig:others} shows where the differences lie. The three choices of the smearing length differ strongly for single particles and clusters, and the difference shrinks
+to little more than a factor of ten for the crystals that have been proposed.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{others}
+\caption{Lifetime of a superposition of two positions far apart, for a ball of water, by three choices of the smearing length, all with the factor $G/2$. Band: ours, for a lightest neutrino between
+$0.1$ and $450\meV$. Broken line: the shortest length that the searches for radiation allow \cite{Curceanu2026}. Dotted line: the Compton wavelength of a
+nucleon, $\val{nucleonblur}$\,m, which is excluded. Dots: two of the experiments of \Fig{fig:interference} \cite{Panda2024,Pedalino2026}. Square: the proposal of Bose and others \cite{Bose2017}. What to see: to test the model one has to go to the right, to heavier bodies.}
+\label{fig:others}
+\end{figure}
+
+\subsection{Where the model can be tested}\label{sec:times}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{The smearing length $\Rz$, the largest distances at which gravity can still entangle two masses that are small against it and stand in two positions each (\Sec{sec:arrangements}), and two lifetimes of a superposition, for several masses of the lightest neutrino. \emph{Crystal}: $10^{-14}$\,kg, a ball of diamond with a radius of $\val{crystalradius}\um$, in positions $250\um$ apart. \emph{Droplet}: water with a radius of $1\um$ in positions far apart. The last row is the upper limit of KATRIN.}
+\label{tab:settling}
+\begin{tabular}{rrrrrr}
+\toprule
+$\mnu$ & $\Rz$ & In line, small & Best arrangement & Crystal & Droplet\\
+(meV) & ($\mu$m) & steps ($\mu$m) & found ($\mu$m) & (s) & (s)\\
+\midrule
+\tablebody{settling}
+\bottomrule
+\end{tabular}
+\end{table}
+
+For a body that is not small against $\Rz$, the density $\mu$ in \Eq{eq:tau} is its own density smeared over $\Rz$, and
+the program evaluates the integral in that form. \Tab{tab:settling} and \Fig{fig:settling} give the results
+\status{calculated}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{settling}
+\caption{Lifetime of a superposition of a ball of water in two positions far apart, against its mass, for four masses of the
+lightest neutrino. The curves meet on the right because bodies much larger than $\Rz$ no longer feel it.
+Dot: the largest cluster that has been seen in two positions \cite{Pedalino2026}. Square: the
+mass and the time of the proposal of Bose and others \cite{Bose2017}.}
+\label{fig:settling}
+\end{figure}
+
+\emph{Superpositions of visible things decay at once.} A pointer of $10^{-9}$\,kg, a millionth of a gram, keeps one for
+$\val{pointer:5}$\,s at $\mnu=5\meV$, and for $\val{pointer:0p5}$\,s at $0.5\meV$. For
+such bodies the result depends only weakly on the neutrino, because they are about as large as $\Rz$ or larger.
+
+\emph{The range where the model can be tested} is that of bodies of about a micrometre, with times
+of the order of a second. There the lifetime depends directly on $\mnu$. The step matters as much as the mass: the droplet of
+\Tab{tab:settling} at $5\meV$ lives in superposition for \val{droplet:5}\,s when its positions are far apart and for about \val{smallstep:5}\,s when they
+are $1\um$ apart. A measured lifetime would weigh the lightest neutrino by \Eq{eq:weigh}, if every other disturbance, such as collisions with gas and heat
+radiation, could be kept smaller. No experiment comes near that today.

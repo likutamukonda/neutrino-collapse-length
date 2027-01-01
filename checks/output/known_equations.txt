@@ -1,0 +1,19 @@
+1. 2p splitting: Dirac's radial equation 10949.6482 MHz, first order 10949.2838; with g and moving proton 10969.0528; measured 10969.0298 +- 0.0124
+   <1/r^3> of 2p times 24: 1.0000000000
+2. Dirac levels in a magnetic field, (E - m) m / qB: [0.     0.     1.     1.     2.     2.     2.9999]   Pauli with g = 2: 0 1 1 2 2 3 3
+3. neutron lines 1-3, 1-4, 1-6 on a grid: [462.927, 647.104, 972.349] Hz
+4. cube moved by a small step: E_G / (G rho M d^2) = 2.09440, isotropic value 2 pi / 3 = 2.09440
+   noise of the distance of two such cubes: 3.481e-20 m/s^2/sqrt(Hz)
+5. U(0) - U(1/2) from random points 0.10170, formula 0.10176
+   heat at 5 meV: 1.374e-30 W/kg; from the neutrino mass 1.374e-30
+   Gaussian of Vinante and Ulbricht with R0 = 2.199 sigma: 1.374e-30 W/kg
+6. width of a followed packet after a long time, in sigma_*, from four starts: [0.707107 0.707107 0.707107 0.707107]  1/sqrt 2 = 0.707107
+   border at 1 meV: 1.19e-18 kg;  (2 m_P^2 m_nu)^(1/3) = 1.19e-18 kg;  width there 1.141 R0;  packet as wide as a water ball at 1.0e-15 kg (ball counted as a point)
+   border at 5 meV: 2.04e-18 kg;  (2 m_P^2 m_nu)^(1/3) = 2.04e-18 kg;  width there 1.141 R0;  packet as wide as a water ball at 3.3e-16 kg (ball counted as a point)
+   border at 450 meV: 9.13e-18 kg;  (2 m_P^2 m_nu)^(1/3) = 9.13e-18 kg;  width there 1.141 R0;  packet as wide as a water ball at 1.6e-17 kg (ball counted as a point)
+7. lifetimes in years at 5 and 450 meV, and time held over lifetime at 450 meV
+   Rubidium atoms far apart       4.0e+13 4.4e+11 1e-19
+   Caesium atom held for a minute 4.5e+15 2.1e+11 1e-17
+   Large organic molecule         3.9e+13 9.3e+07 8e-19
+   Molecules of 27 000 u          5.6e+12 1.3e+07 2e-17
+   Sodium cluster                 5.4e+11 9.4e+05 4e-16

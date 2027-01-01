@@ -1,0 +1,54 @@
+\section{Dictionary: spacetime algebra, complex quaternions and complex matrices}\label{app:dictionary}
+
+The even part of the spacetime algebra, the complex quaternions and the complex $2\times2$ matrices are one
+algebra of real dimension eight, written in three ways. \Tab{tab:dictionary} lists the eight basis elements in
+each language. Here $\vps=\gamma_0\gamma_1\gamma_2\gamma_3$ is the unit pseudoscalar, $\sigma_k=\gamma_k\gamma_0$,
+the quaternion units are $q_k=-\vps\sigma_k$, $\ii$ is the complex unit of the complex quaternions, which
+commutes with the $q_k$, and $\hat\sigma_k$ are the Pauli matrices. The program
+\texttt{code/place\_spin.py} builds the left column from Dirac matrices, finds that the eight elements span
+\val{checkSTArank} real dimensions, and confirms that all three columns have the same multiplication table, to
+\val{checkSTA}.
+
+\begin{table}[!htbp]
+\centering
+\caption{The same eight elements in three languages, and what they mean. The index $k$ runs over $1,2,3$, and
+$(k,l,m)$ is $(1,2,3)$ or a cyclic shift of it.}
+\label{tab:dictionary}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Spacetime algebra & Complex quaternions & $2\times2$ matrices & Meaning \\
+\midrule
+$1$ & $1$ & $\mathbf{1}$ & number \\
+$\vps$ & $\ii$ & $\ii\,\mathbf{1}$ & unit pseudoscalar; squares to $-1$ \\
+$\vps\sigma_k=-q_k$ & $-q_k$ & $\ii\hat\sigma_k$ & plane of a rotation about axis $k$ \\
+$\sigma_k=\gamma_k\gamma_0$ & $\ii\,q_k$ & $\hat\sigma_k$ & plane of a boost along axis $k$ \\
+\midrule
+$\sigma_k^2 = 1$ & $(\ii q_k)^2=1$ & $\hat\sigma_k^2=\mathbf{1}$ & \\
+$q_k^2=-1$,\; $q_lq_m=q_k$ & $q_k^2=-1$,\; $q_lq_m=q_k$ & $(-\ii\hat\sigma_k)^2=-\mathbf{1}$ & quaternion rules \\
+$\sigma_1\sigma_2\sigma_3=\vps$ & $(\ii q_1)(\ii q_2)(\ii q_3)=\ii$ & $\hat\sigma_1\hat\sigma_2\hat\sigma_3=\ii\mathbf{1}$ & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Three uses of the dictionary in this paper:
+
+\begin{itemize}
+\item \emph{Rotations and boosts.} The rotor of a rotation by the angle $\theta$ about axis $k$ is $\exp(q_k\theta/2)$
+and acts on a vector $a$ as $a\mapsto R\,a\,\tilde R$, with $\tilde R$ the reverse of $R$. The rotor of a boost of
+rapidity $\eta$ along axis $k$ is $\exp(\sigma_k\eta/2)=\exp(q_k\,\vps\eta/2)$, the same rotor at the imaginary
+angle $\vps\eta$. In complex quaternions this reads $\exp(\ii q_k\eta/2)$, and in matrices
+$\exp(\hat\sigma_k\eta/2)$.
+\item \emph{Positions.} A spacetime vector $x=x^\mu\gamma_\mu$ becomes $x\gamma_0 = x^0+x^k\sigma_k$, the complex
+quaternion $x^0+\ii\,x^kq_k$ or the Hermitian matrix $x^0\mathbf{1}+x^k\hat\sigma_k$. Its product with the
+conjugate, $x^0 - x^k\sigma_k$, is the Minkowski square $(x^0)^2-\abs{\vx}^2$; for the matrix it is the
+determinant.
+\item \emph{The complex vector.} A bivector $F=a^k\sigma_k+\vps\,b^k\sigma_k$ is the complex quaternion
+$\ii\,(\vect a+\ii\vect b)\cdot\vect q$ and the matrix $(\vect a+\ii\vect b)\cdot\hat{\vect\sigma}$. With
+$\vect a=\vN$ and $\vect b=\vJ$ this is the complex vector $\vN+\ii\vJ$ of \Sec{sec:complexvector}; with
+$\vect a$ and $\vect b$ the electric and magnetic fields, in units with $c=1$, it is the
+Riemann--Silberstein combination $\vect E+\ii\vect B$. In all three languages the complex unit of $\vN+\ii\vJ$ is the unit pseudoscalar $\vps$.
+\end{itemize}
+
+Signs differ between authors. The working notes of this programme write the unit pseudoscalar as
+$e_1e_2e_3e_0$, which is $-\vps$; both square to $-1$ and the choice only fixes an orientation, the same choice
+as between $\vN+\ii\vJ$ and $\vN-\ii\vJ$ in \Sec{sec:complexvector}.

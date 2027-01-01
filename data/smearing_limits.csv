@@ -1,0 +1,8 @@
+label,limit_m,shape_of_the_smearing,confidence,source,where_in_the_source
+Force noise in LISA Pathfinder,8.2e-14,"Gaussian, standard deviation",not stated,VinanteUlbricht2021,"arXiv:2109.14980, text"
+Neutron stars,1e-13,"Gaussian, standard deviation",not stated,VinanteUlbricht2021,"arXiv:2109.14980, text; Tilloy and Stace give the same number with a kernel half as strong"
+Neptune,3.7e-12,"Gaussian, standard deviation",not stated,VinanteUlbricht2021,"arXiv:2109.14980, text"
+Copper stage at millikelvin,4.6e-12,"Gaussian, standard deviation",not stated,VinanteUlbricht2021,"arXiv:2109.14980, text"
+"Radiation, Gran Sasso",0.54e-10,not specified,95 %,Curceanu2026,"arXiv:2610.35608, converted there to the factor G/2"
+"Radiation, Majorana",0.87e-10,not specified,95 %,Curceanu2026,"arXiv:2610.35608, converted there to the factor G/2"
+"Radiation, XENONnT",4.5e-10,not specified,95 %,Curceanu2026,"arXiv:2610.35608, Eq. (6)"

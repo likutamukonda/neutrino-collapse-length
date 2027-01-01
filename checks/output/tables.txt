@@ -1,0 +1,18 @@
+m   R0/um  crystal s   droplet s   rel.err
+  0.1     986.6     518.7     74.06  1.3e-02 3.7e-04
+  0.5     197.3     7.058     14.81  1.2e-03 3.8e-04
+    1     98.66     1.937     7.407  5.6e-04 3.7e-04
+    2     49.33    0.7775     3.702  4.5e-04 3.7e-04
+    5     19.73    0.2783     1.483  4.1e-04 3.7e-04
+   10     9.866    0.1348     0.744  3.8e-04 3.7e-04
+   30     3.289   0.04522     0.257  3.7e-04 3.9e-04
+  450    0.2193   0.01195   0.07667  3.6e-04 3.7e-04
+pointer 0.5 2.713554881163461e-10
+pointer 5 8.531137686612232e-11
+cluster 5 meV yr 10330860.072060874 545828935654.5277
+water drop 25um, 100um apart: s at 1.2, 1.27, 1.35 mm: [np.float64(0.00865), np.float64(0.01034), np.float64(0.01072)]
+plate G/2 R0=1e-7,1e-5,1e-4,2e-4 Gauss: [np.float64(0.06743), np.float64(0.07486), np.float64(0.19275), np.float64(0.44124)]  ball: [np.float64(0.06742), np.float64(0.11062), np.float64(0.18074)]
+plate their factor R0=1e-7,1e-5,1e-4,2e-4 Gauss: [np.float64(0.00268), np.float64(0.00298), np.float64(0.00767), np.float64(0.01755)]  ball: [np.float64(0.00268), np.float64(0.0044), np.float64(0.00718)]
+proposal without the rule: in line -0.0781617306617997  side by side, nearest 200 um -0.14628309361295383
+border in meV: in line, after 2.5 s 0.3639811760509412 ; at short times 0.36535574127950365 ; side by side 0.5069395100748976 ; in line with the blurred pull 0.06657971055535282
+one crystal of the proposal at 0.8485 meV settles after s: 2.4973883325933763

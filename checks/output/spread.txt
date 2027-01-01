@@ -1,0 +1,6 @@
+240 random entangled states: smallest sum of the squared spreads 0.3956; 120 mixtures: 0.3966; bound 0.25
+l =  0: 0.48057, has to lie between 0.25 and 1.25000
+l =  1: 0.38079, has to lie between 0.25 and 0.58333
+l =  3: 0.31555, has to lie between 0.25 and 0.39286
+l = 10: 0.27321, has to lie between 0.25 and 0.29762
+l = 30: 0.25813, has to lie between 0.25 and 0.26639

@@ -1,0 +1,152 @@
+\section{Limiting distances for different arrangements}\label{sec:arrangements}
+
+The condition of \Sec{sec:theorem} is now applied to definite arrangements of positions. All distances are in units of $\Rz$, and
+$\Ub$ is the pair energy of the even ball, \Eq{eq:U}, unless we say otherwise. The bodies are small against $\Rz$; \Sec{sec:wide} says what
+changes when they are not. \Fig{fig:pair} shows it together with
+the four arrangements of two positions each that matter most.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{pair_energy}
+\caption{Left: the smeared pair energy $\Ub(r)$ of \Eq{eq:U} and Newton's $1/r$. They agree beyond $2\Rz$. Right: four arrangements of two positions
+for each body. Dots are the positions of one body, squares those of the other; the arrows mark the distance of the nearest positions.}
+\label{fig:pair}
+\end{figure}
+
+\subsection{Two positions each}\label{sec:arr2}
+
+For two positions each we use \Eq{eq:two}. Where the steps are small, the differences in it become derivatives, and the borders
+follow from short equations. Let $x$ be the distance of the nearest positions, a prime the derivative with respect to it, and note
+that $\Ub(0)-\Ub(s)\simeq s^2/2$ for a small step $s$ of the even ball.
+\begin{itemize}
+\item \emph{In line, small steps.} All four positions lie on one line, and both steps are small. Then $S_g\simeq -s_As_B\,g''(x)$, and
+\Eq{eq:two} becomes $\Ub''(x)^2+\Vp''(x)^2>1$.
+\item \emph{Side by side, small steps.} Both steps are across the line that joins the bodies. Then $S_g\simeq -s_As_B\,g'(x)/x$, and
+the condition is $\Ub'(x)^2+\Vp'(x)^2>x^2$.
+\item \emph{Side by side, steps much larger than $x$.} Only the two nearest pairs count, each at the distance $x$. The condition is
+$\Ub(x)^2+\Vp(x)^2>\Ub(0)^2$.
+\item \emph{Small step in the middle.} One body has two positions a small step apart, half-way between the two positions of the other. The condition is
+$2\,[\Ub'(x)^2+\Vp'(x)^2]>\Ub(0)-\Ub(2x)$.
+\end{itemize}
+\Tab{tab:arrangements} lists the largest $x$ for each \status{calculated}. For a Gaussian smearing of width $\sigma$ the same four equations hold,
+with $\Ub(r)=\operatorname{erf}(r/2)/r$ in units of $\sigma$ and with $1/(6\sqrt\pi)$ in place of 1 for the curvature of $\Ub$ at zero.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Two positions for each mass: the largest distance of the nearest positions at which gravity can entangle, in units of $\Rz$ for the even ball and of $\sigma$ for the Gaussian. The rows are limits: they are approached as the small steps shrink or as the wide steps grow. The last row is the best arrangement we found.}
+\label{tab:arrangements}
+\begin{tabular}{lccc}
+\toprule
+& Even ball, & Even ball, & Gaussian,\\
+Arrangement & Newtonian & smeared & smeared\\
+& interaction & interaction & interaction\\
+\midrule
+\tablebody{arrangements}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{A check from outside.} Trillo and Navascués give $0.850872\,\sigma$ for the first row and $2.21093\,\sigma$ for the third,
+for the Gaussian with a smeared interaction \cite{Trillo2025}. Our condition gives $\val{gaussblur:line}\,\sigma$ and $\val{gaussblur:sidefar}\,\sigma$, from a
+different derivation and a different program. For the first row Braccini and others solve the same equation and print $0.83\,\sigma$
+\cite{Braccini2026}; our program does not confirm that rounding. The last row reaches farther than both arrangements of Trillo and Navascués.
+
+\emph{Finite steps.} The borders of the small steps are never quite reached, because with the step the speed of the entangling
+goes to zero as well. For the last row and the Newtonian interaction the border is at \val{midstep005}, \val{midstep010}, \val{midstep025} and \val{midstep050}
+(in units of $\Rz$) when the two positions in the middle are $0.05$, $0.1$, $0.25$ and $0.5$ apart. \Fig{fig:where} shows how
+the borders move with the size of the step.
+
+\emph{Is there a better arrangement?} We searched for one. From \val{search:n} random shapes of four positions in space for each of the three
+columns, the best were improved step by step. In every column the search ends at the last row: it stops at
+\val{search:ballplain}, \val{search:ballblur} and \val{search:gaussblur}, with a step in the middle that
+shrinks towards zero \status{calculated}. A second search by another method (\texttt{checks/search.py}) ends at the same arrangement. This is good evidence and no proof, so we call the last row the best arrangement
+we found.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{where}
+\caption{Where gravity can entangle two bodies with two positions each: below the lines, for steps of finite size. Thick lines: Newtonian interaction. Thin grey lines:
+smeared interaction (for positions in line only at very small steps). Squares: the proposal of Bose and others \cite{Bose2017}, which
+is in line, for four masses of the lightest neutrino. It has to be compared with the full line, and the filled square lies on that
+border. With the steps side by side and the same nearest distance the squares stay where they are and the broken line counts (\Sec{sec:experiments}).}
+\label{fig:where}
+\end{figure}
+
+\subsection{Many positions in line}\label{sec:lines}
+
+A body can stand in more than two positions. Let the first body stand in many positions on a line, and the second in many positions on
+the same line, all to the right of the first. Rows of single positions, $16\,\Rz$ long and $0.1\,\Rz$
+apart, already entangle up to $\val{row:plain}\,\Rz$ with the Newtonian interaction ($\val{row:blur}\,\Rz$ with the smeared one). Longer and denser rows reach
+farther, but not without end. For lines filled densely with positions, the largest distance of the ends that face each other is
+$\val{line100:plain}\,\Rz$ for a length of $100\,\Rz$, and it converges to
+\begin{equation}
+  \val{lines:plain}\,\Rz\ \text{(Newtonian)},\qquad \val{lines:blur}\,\Rz\ \text{(smeared)}
+\end{equation}
+for endless lines \status{calculated}. That there is a limit can be understood. On a line, the
+energy of spread-out charges among themselves grows with the logarithm of their extent over $\Rz$. The energy between two half lines does not
+grow. So far beyond $\Rz$ the loss of coherence always wins. Both numbers are lower limits that converge as the cells get finer. A second program with other cells and
+lengths up to $10^{10}\,\Rz$ (\texttt{checks/endless.py}) rises to the same values and finds no change beyond $10^8\,\Rz$.
+
+\subsection{Positions on a sheet: no limiting distance}\label{sec:sheets}
+
+Across the line the outcome is different. Let the positions of each body fill a whole plane, and let the two planes face each other at
+the distance $D$. Take as weights a wave with the wave number $k$, that is, the wavelength $2\pi/k$, on both planes. Far
+beyond $\Rz$ the energy of a wave with itself is proportional to $2\pi/k$, and that of two waves at the distance $D$ to
+$2\pi\ee^{-kD}/k$. With $\Ub=\Vp$ there, \Eq{eq:condition} fails, and gravity entangles, exactly if
+\begin{equation}\label{eq:sheet}
+  \sqrt2\,\ee^{-kD}>1,\qquad\text{that is}\qquad \frac{2\pi}{k}>\frac{4\pi}{\ln2}\,D=\val{wave}\,D \quad\status{derived} .
+\end{equation}
+\Fig{fig:sheet} shows the wave and this border. Neither the smearing length nor the masses appear. If a body is spread over a wide enough sheet, gravity can entangle it with
+another one at \emph{any} distance, although each pair of positions far apart loses its coherence. Trillo and Navascués had
+already seen that spreading across the line helps \cite{Trillo2025}, and Layton and Panella that wide plates need no smearing
+\cite{LaytonPanella2026}. \Eq{eq:sheet} says that in the end nothing but the spread is
+needed.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{sheet}
+\caption{Left: the same wave of weights on two sheets of positions at the distance $D$; plus and minus are its crests and troughs. Right: the energy between the
+sheets over the energy within them, $\sqrt2\,\ee^{-kD}$. What to see: a short wave dies out before it reaches the other sheet, a long one
+does not, and above \val{wave} times the distance gravity entangles.}
+\label{fig:sheet}
+\end{figure}
+
+A real sheet has an edge. For two equal discs that face each other, far apart compared with $\Rz$, the width has to be
+\val{disc:1} times the distance. The first pattern to entangle has the opposite sign on the two halves of a disc. \Fig{fig:discs} shows the
+width that is enough at every distance; at $2\Rz$ it is $\val{discwidth:2}\,\Rz$, at $5\Rz$ it is $\val{discwidth:5}\,\Rz$ \status{calculated}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{discs}
+\caption{Two bodies whose positions fill two equal discs that face each other: the width that is enough for gravity to entangle them,
+against the distance of the discs, for weights that go as the cosine of the angle on the disc. Below $\val{ballplain:side}\,\Rz$
+the Newtonian interaction entangles at any width. Far out both lines approach \val{disc:1} times the distance. The uneven shape at small widths does
+not go away with a finer calculation.}
+\label{fig:discs}
+\end{figure}
+
+This is a statement of principle and hardly one for the laboratory. Each \emph{single} body would have to be in a superposition that is
+spread over a width of many $\Rz$, at a distance where the entangling is slow. But it changes what the model says. There is
+no distance beyond which gravity in the Di\'osi--Penrose model cannot entangle; there is one only for a given spread of
+the positions. Any statement of a largest distance has to name the arrangement.
+
+\subsection{Bodies wider than the smearing length}\label{sec:wide}
+
+For a body that is not small, its shape counts as well as its positions, and the limits in units of $\Rz$ are lost already for two positions each. Layton and
+Panella show this for two wide thin plates whose positions interleave, as in \Fig{fig:plates} \cite{LaytonPanella2026}. The pair energy of two wide plates
+falls in proportion to their distance $z$, so up to a factor and a constant $\Ub=\Vp=-\abs z$ as soon as the smeared plates no longer overlap. With a step of length $1$ for each plate
+and $b_1$ a distance $d$ from $a_1$, \Eq{eq:two} reads
+\begin{equation}
+  2\,(2-2d)^2>4,\qquad\text{that is}\qquad d<1-\frac1{\sqrt2}=\val{plates}\ \text{steps}\quad\status{derived} .
+\end{equation}
+This is their result, and our condition gives it in one line, which is a third check from outside. Neither the smearing length nor the masses
+appear. The largest distances of \Tab{tab:settling} and \Tab{tab:arrangements} are therefore those of small bodies. The crystals of \Sec{sec:experiments} are small in this sense:
+their radius is $\val{crystalradius}\um$, and the values of $\Rz$ that matter there are larger than $100\um$.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{plates}
+\caption{Two wide thin plates, seen from the side, in two positions each. The positions interleave. What to see: the attraction between wide plates does not get weaker
+with the distance, so only the ratio of $d$ to the step counts, and no smearing is needed.}
+\label{fig:plates}
+\end{figure}

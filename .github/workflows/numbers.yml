@@ -1,0 +1,35 @@
+# Runs the program that prints every number of the paper and compares the result with the saved output,
+# then two of the referee's independent checks.
+name: numbers
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Print every number of the paper again
+        run: |
+          mv code/output/parts.json saved.json
+          python code/paper_numbers.py
+      - name: Compare with the saved output
+        run: python code/compare_output.py saved.json
+      - name: Independent checks of the propositions, of the theorem and of the recovered equations
+        run: |
+          python checks/spread.py
+          python checks/theorem.py
+          python checks/known_equations.py
+          python checks/means.py

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "The lightest neutrino as the length scale of gravitational collapse, and when gravity can still entangle"
+type: software
+authors:
+  - family-names: Mukonda
+    given-names: Shikukumwa Likuta
+    affiliation: "University of Namibia, Windhoek, Namibia"
+version: "draft"
+license: MIT
+repository-code: "https://github.com/likutamukonda/neutrino-collapse-length"

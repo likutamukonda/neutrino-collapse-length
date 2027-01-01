@@ -1,0 +1,248 @@
+\section{Position and spin of a free particle}\label{sec:place}
+
+This section says what ``the position of a particle with spin'' means and how sharp it can be. The generators of rotations and boosts form one complex vector; in the spacetime algebra the imaginary unit
+of that vector is the unit pseudoscalar; the centre of a spinning particle that all observers share is never sharper than $\hb/(2mc)$;
+a charge at the complex centre has the magnetic moment of $g=2$; and the equations of Dirac, Pauli and Schr\"odinger follow from the boosts of a spin. The last subsection asks the hydrogen atom at which of the possible centres the
+charge of the electron sits. Most of this is known, and it is derived here because the length $\hb/(2mc)$, which the rest of the paper needs, comes out of it. New, as far as we know, is the sharp bound of
+\Sec{sec:sharp}. The program \texttt{code/place\_spin.py} checks the
+formulas of \Secs{sec:complexvector}{sec:unitvolume} and of \App{app:dictionary} in the conventions used here, \texttt{code/smallest\_spread.py} those of
+\Sec{sec:sharp} and \App{app:spread}, and \texttt{code/known\_limits.py} those of \Secs{sec:dirac}{sec:charge}. The largest deviations are printed in \Tab{tab:placechecks}.
+
+\subsection{Lorentz transformations of angular momentum and mass moment}\label{sec:complexvector}
+
+A body with energy $E$, momentum $\vp$ and spin $\vS$, whose centre is at $\vx$ at time $t$, carries six
+conserved quantities that belong to the Lorentz group: the angular momentum and the mass moment,
+\begin{equation}\label{eq:JN}
+  \vJ = \vx\times\vp + \vS, \qquad \vN = \frac{E}{c}\,\vx - c\,t\,\vp .
+\end{equation}
+$\vJ$ generates rotations. $\vN$ generates boosts, that is, changes to another velocity; it is $c$ times the usual boost
+generator $\vect K$, chosen so that $\vN$ and $\vJ$ have the same unit. In a covariant notation both are parts of
+one antisymmetric tensor $M^{\mu\nu}$, with $N_k = M^{k0}$ and $J_k=\tfrac12\varepsilon_{kij}M^{ij}$; here
+$\varepsilon_{kij}$ is the totally antisymmetric symbol with $\varepsilon_{123}=1$, and summed indices run over
+$1,2,3$.
+
+Under every Lorentz transformation $\Lambda$ the tensor changes as $M\mapsto\Lambda M\Lambda^{\mathsf T}$. Give the body a boost to the velocity $v$ along axis 3, with
+$\gamma=1/\sqrt{1-v^2/c^2}$ and $\beta=v/c$. Multiplying the matrices out gives
+\begin{equation}\label{eq:boost}
+\begin{aligned}
+  N_1'&=\gamma\,(N_1-\beta J_2), & N_2'&=\gamma\,(N_2+\beta J_1), & N_3'&=N_3,\\
+  J_1'&=\gamma\,(J_1+\beta N_2), & J_2'&=\gamma\,(J_2-\beta N_1), & J_3'&=J_3 .
+\end{aligned}
+\end{equation}
+This is the rule by which electric and magnetic fields mix, with $\vN$ in the role of $\vect E$ and $-\vJ$ in that of $c\vect B$. Two familiar facts can be read off. A body at rest at the distance $x_2$
+from axis 3 has $\vJ=0$ and $N_2=mc\,x_2$. After the boost it has $J_1'=\gamma\beta N_2=x_2\,(\gamma mv)$, the angular momentum of a body that moves past at that distance with the momentum
+$\gamma mv$. And $N_3$ does not change while the energy grows to $\gamma mc^2$, so by \Eq{eq:JN} the coordinate $x_3$ at the time $t'=0$ shrinks to $x_3/\gamma$. That is the Lorentz contraction.
+
+In \Eq{eq:boost} the six numbers move as three complex ones. With the rapidity $\eta$, $\tanh\eta=\beta$, the first two columns read $N_1'+\ii J_1'=\cosh\eta\,(N_1+\ii J_1)+\ii\sinh\eta\,(N_2+\ii J_2)$ and so on, and in general
+\begin{equation}\label{eq:complexmove}
+  \vN' + \ii\vJ' = W(\Lambda)\,\bigl(\vN+\ii\vJ\bigr), \qquad W W^{\mathsf T} = 1,\quad \det W = 1,
+\end{equation}
+with $W$ a complex $3\times3$ matrix. A rotation by the angle $\theta$ about an axis gives the ordinary rotation
+matrix $W=R(\theta)$ about that axis. A boost of rapidity $\eta$ along the same axis gives $W=R(-\ii\eta)$: a
+boost is a rotation by an imaginary angle. (The conjugate combination $\vN-\ii\vJ$ moves with $R(+\ii\eta)$; which of
+the two one calls $\vN+\ii\vJ$ is a choice of orientation.)
+This is the standard isomorphism between the proper Lorentz group and the complex rotations of three
+dimensions; the program confirms \Eq{eq:complexmove} and the imaginary angle to \val{checkNJlinear} and
+\val{checkPushTurn} for \val{checkNJtrials} random Lorentz transformations.
+
+For a body at rest, $\vp=0$ and $E=mc^2$, \Eq{eq:JN} gives $\vN = mc\,\vx$ and $\vJ=\vS$, so
+\begin{equation}\label{eq:complexplace}
+  \frac{\vN+\ii\vJ}{mc} \;=\; \vx + \ii\,\frac{\vS}{mc} .
+\end{equation}
+The real part is the position; the imaginary part is the spin divided by $mc$, a length. For an electron or a
+neutrino, with $\abs{\vS}=\hb/2$, that length is $\hb/(2mc)$. Spinning bodies with a complex centre
+$\vx+\ii\vS/(mc)$ go back to Newman and Janis, who obtained the Kerr metric by shifting the Schwarzschild centre
+by an imaginary amount \cite{NewmanJanis1965}, and to Newman and Winicour, who read the spin of any classical relativistic particle as
+the displacement of its centre of mass into complex Minkowski space \cite{NewmanWinicour1974}. Kim derives the same complexified space, which he calls spinspacetime,
+directly from Poincaré invariance \cite{Kim2023}. The present paper uses \Eq{eq:complexplace} and nothing more of that work.
+
+\subsection{The imaginary unit is the unit pseudoscalar}\label{sec:unitvolume}
+
+The $\ii$ in $\vN+\ii\vJ$ can be read geometrically. In the spacetime algebra \cite{Hestenes2003}, the real
+Clifford algebra of Minkowski space, the four basis vectors $\gamma_0,\dots,\gamma_3$ obey
+$\gamma_\mu\gamma_\nu+\gamma_\nu\gamma_\mu = 2\eta_{\mu\nu}$ with $\eta=\mathrm{diag}(1,-1,-1,-1)$. Their
+product is the unit pseudoscalar, an oriented unit of four-dimensional volume,
+\begin{equation}\label{eq:unitvolume}
+  \vps = \gamma_0\gamma_1\gamma_2\gamma_3, \qquad \vps^2 = -1 .
+\end{equation}
+The products $\sigma_k=\gamma_k\gamma_0$ are the planes of the boosts along the three axes; they square to $+1$
+and their product is again $\vps$. The planes of the rotations are $\vps\sigma_k$, which square to $-1$. So the plane of a
+rotation is the unit pseudoscalar times the plane of the boost along the same axis, and the rotor of a boost,
+$\exp(\sigma_k\eta/2)$, is the rotor of a rotation, $\exp(-\vps\sigma_k\theta/2)$, taken at the angle
+$\theta=\vps\eta$. The unit pseudoscalar commutes with every $\sigma_k$ and with every $\vps\sigma_k$, so on these
+planes it behaves exactly as a complex unit, although it anticommutes with the vectors $\gamma_\mu$. This is
+how Hestenes reads the imaginary unit of the Pauli and Dirac theories \cite{Hestenes2003}. \App{app:dictionary} gives a short dictionary between the spacetime algebra, the complex quaternions, in which earlier work on this programme
+was written, and the complex $2\times2$ matrices.
+
+\subsection{The frame-independent centre is never sharper than \texorpdfstring{$\hb/(2mc)$}{hbar/2mc}}\label{sec:sharp}
+
+In quantum mechanics the components of $\vN$ are operators, and the commutators of the Lorentz group give
+\begin{equation}\label{eq:NN}
+  \comm{N_i}{N_j} = -\ii\hb\,\varepsilon_{ijk}\,J_k .
+\end{equation}
+Two boosts along different axes, done in the two possible orders, differ by a rotation. So the parts of the real position in
+\Eq{eq:complexplace} cannot all be sharp at once. How large the effect is depends on what is meant by the position of a particle that
+\emph{moves}. This cannot be left out: by Heisenberg's relation a state as sharp as $\hb/(2mc)$ contains momenta of the order of $mc$, so
+a particle that sharp is not at rest.
+
+\emph{Three centres.} Let $\vect s$ be the spin of the particle, with components $\pm\hb/2$, and let $\vx$ now be the position operator of Newton and
+Wigner, whose three components commute \cite{NewtonWigner1949}. Pryce compared the simple definitions of a centre
+\cite{Pryce1948,Aguilar2013}. Two more of them matter here,
+\begin{equation}\label{eq:centres}
+  \vect Q=\vx+\frac{c^2\,\vp\times\vect s}{E\,(E+mc^2)},\qquad\qquad
+  \vect X=\vx-\frac{\vp\times\vect s}{m\,(E+mc^2)} .
+\end{equation}
+$\vect Q$ is the centre of energy, and $\vx$ is a weighted mean of $\vect Q$ and $\vect X$. For a particle at rest all three
+are the real part of \Eq{eq:complexplace}. For a moving one they differ, and only $\vect X$ is the same line in spacetime for every observer. We call it the \emph{frame-independent centre}. What is
+sharp for one observer in the sense of $\vx$ or $\vect Q$ is not sharp for another who moves \cite{Pryce1948,Gale2025}. We use $\vect X$, for two reasons. A
+length that all clocks are to share should not depend on one observer. And $\vect X$ is the real part of the complex position of Newman and
+Kim for a moving particle as well. The components of $\vect X$ do not commute:
+\begin{equation}\label{eq:qq}
+  \comm{X_i}{X_j} = \ii\,\frac{\hb}{(mc)^2}\,\varepsilon_{ijk}\,S_k ,
+\end{equation}
+where $\vect S=\vJ-\vect Q\times\vp$ is the spin about the centre of energy, which is $\vect s$ for a particle at rest.\footnote{For $\vect Q$ the
+right side is $-\ii\hb c^2\varepsilon_{ijk}S_k/E^2$. The review \cite{Aguilar2013} prints the same size for $\vect X$, in the form $\{X_1,X_2\}=-S_3/M^2$, but the
+sign of $\vect Q$ for both. The program finds opposite signs, and they have to be opposite, or no weighted mean of the two could have
+components that commute.} Tedesco and Colatto study the domain of this algebra; they name a scale of the order of $\hb/(mc)$ but prove no smallest spread \cite{TedescoColatto2026}.
+
+\emph{The bound.} For any two operators $A$ and $B$ and any state, the standard deviations $\Delta A$ and $\Delta B$ obey Robertson's
+inequality $\Delta A\,\Delta B \ge \tfrac12\abs{\mean{\comm AB}}$, the general form of Heisenberg's. For a slow particle whose spin points
+along axis 3, \Eq{eq:qq} then gives
+\begin{equation}\label{eq:robertson}
+  \Delta X_1\,\Delta X_2 \;\gtrsim\; \Bigl(\frac{\hb}{2mc}\Bigr)^2 .
+\end{equation}
+This shows where the length comes from, but it does not settle the question, because $\vect S$ shrinks when the particle is fast.
+The full answer is this.
+\begin{proposition}[smallest spread]\label{prop:spread}
+In every state of a free particle with spin $\tfrac12$ and mass $m>0$,
+\begin{equation}\label{eq:sumbound}
+  \Delta X_1^2+\Delta X_2^2+\Delta X_3^2 \;>\; \Bigl(\frac{\hb}{2mc}\Bigr)^2 ,
+\end{equation}
+and the right side cannot be replaced by anything larger. The state may be pure or mixed, and its spin may be entangled with its
+motion or with anything else \status{derived}.
+\end{proposition}
+In words: the root mean square distance of the frame-independent centre from its mean is more than $\hb/(2mc)$, for every observer, at every time and in every
+state. The proof is in \App{app:spread}. It turns $\vect X^2$ into a problem in one variable, which lies just above that of the
+hydrogen atom, whose lowest value is known. \Fig{fig:floor} shows the smallest spread for each orbital quantum number $l$. It is
+\val{spread:0} times $\hb/(2mc)$ without orbital motion, \val{spread:1} times for $l=1$, \val{spread:10} times for $l=10$, and it comes as close to
+$\hb/(2mc)$ as one likes for large $l$ \status{calculated}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{floor}
+\caption{Left: which spreads are possible for the three centres of \Eq{eq:centres}. Right: the smallest spread of the frame-independent centre for each orbital
+quantum number $l$ (dots) and the bound of \Eq{eq:sumbound} (broken line). What to see: only the centre that all observers share has a smallest spread, and
+that spread is $\hb/(2mc)$.}
+\label{fig:floor}
+\end{figure}
+
+\emph{What it does not say.} It holds for the centre $\vect X$ and not for every quantity that has been called a position. The components of $\vx$
+commute, so in that sense a position can be as sharp as one likes, whatever the spin. The same is true of $\vect Q$ in a wave packet that is fast enough
+(\App{app:spread}). And it is a lower bound and not a typical size: the states close to it are fast, and a slow particle is spread much wider, by Heisenberg's relation alone. Nothing
+in the argument depends on whether the particle is its own antiparticle, so it holds for Dirac and for Majorana neutrinos alike. It
+depends on the mass only through $\hb/(2mc)$: the lighter the particle, the coarser the limit. \Tab{tab:placechecks} gives this length for three
+particles.
+
+\begin{table}[!htbp]
+\centering
+\caption{The length $\hb/(2mc)$ for three particles, and the checks of this section. For the neutrino the mass is left open; the length falls as one over it.}
+\label{tab:placechecks}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Particle or check & Value \\
+\midrule
+Proton & $\val{Rproton}$\,m \\
+Electron & $\val{Relectron}$\,m \\
+Lightest neutrino of mass $\mnu$ & $\val{Rcoef}\um\times(1\meV/\mnu)$ \\
+\midrule
+boost of $\vN$ and $\vJ$, \Eq{eq:boost} & largest gap $\val{checkBoost}$ \\
+$\vN+\ii\vJ$ moves complex-linearly, \Eq{eq:complexmove} & largest gap $\val{checkNJlinear}$ \\
+$W W^{\mathsf T}=1$, $\det W=1$ & largest gap $\val{checkNJorth}$ \\
+boost of rapidity $\eta$ $=$ rotation by $-\ii\eta$ & largest gap $\val{checkPushTurn}$ \\
+$\vect X$ is the same for all observers, \Eq{eq:qq}, and \Eq{eq:Xsquare} & largest gap $\val{checkSpread}$ \\
+Dirac's equation from boosts, \Eq{eq:dirac} & largest gap $\val{checkDirac}$ \\
+relations and multiplication table of \App{app:dictionary} & largest gap $\val{checkSTA}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The same length appears in Dirac's equation, where an electron at rest trembles \cite{Schroedinger1930}. Its velocity operator
+has the size $c$ and rotates at the frequency $2mc^2/\hb$, so its position swings by $c\,\hb/(2mc^2)=\hb/(2mc)$, which is the amplitude that Schr\"odinger gave himself. We mention it only as a second, independent
+place where this length marks the limit of a sharp position; the argument above does not use it.
+
+\subsection{A charge at the complex position has \texorpdfstring{$g=2$}{g = 2}}\label{sec:g2}
+
+Put a point charge $q$ at the complex centre $\vx+\ii\,\vect y$ with $\vect y = \vS/(mc)$, and compute its field
+as the analytic continuation of the Coulomb field. Far away the field has a complex dipole moment $q\,(\vx+\ii
+\vect y)$ about the origin. Newman shows that the real part is the electric dipole moment and the imaginary part
+the magnetic one \cite{Newman2002}. In SI units the magnetic moment is $\vect\mu=qc\,\vect y=(q/m)\,\vS$. This is twice the ratio $q/(2m)$ of a rotating charged ball with the same mass and charge,
+that is, a gyromagnetic factor $g=2$, the value that Dirac's equation gives \cite{Dirac1928}. Newman and Winicour noted this in 1974
+\cite{NewmanWinicour1974}. Here the result is a check: the imaginary part of \Eq{eq:complexplace} is not only a formal device,
+because it gives the right magnetic moment by itself.
+
+\subsection{From boosts to the equations of Dirac, Pauli and Schr\"odinger}\label{sec:dirac}
+
+A spin $\tfrac12$ at rest is described by two complex numbers, a spinor $\chi$. By \Sec{sec:complexvector} a boost is a rotation by an imaginary angle, and the sign of that angle can be
+chosen in two ways, one for $\vN+\ii\vJ$ and one for $\vN-\ii\vJ$. On a spinor a rotation by $\theta$ about the direction $\vect n$ acts as $\exp(-\ii\theta\,\vect\sigma\cdot\vect n/2)$, with the Pauli matrices $\vect\sigma$. So a boost of rapidity $\eta$
+along $\vect n$ gives two spinors,
+\begin{equation}
+  \phi_{+}=\ee^{+\eta\,\vect\sigma\cdot\vect n/2}\,\chi,\qquad \phi_{-}=\ee^{-\eta\,\vect\sigma\cdot\vect n/2}\,\chi .
+\end{equation}
+A theory that treats both orientations alike keeps both. Eliminate $\chi$: $\phi_+=\ee^{\eta\,\vect\sigma\cdot\vect n}\phi_-=(\cosh\eta+\vect\sigma\cdot\vect n\sinh\eta)\,\phi_-$. The energy is $E=mc^2\cosh\eta$ and the momentum $c\vp=mc^2\sinh\eta\;\vect n$, hence
+$mc^2\phi_+=(E+c\,\vect\sigma\cdot\vp)\,\phi_-$. Since $(E-c\,\vect\sigma\cdot\vp)(E+c\,\vect\sigma\cdot\vp)=E^2-c^2p^2=m^2c^4$, the relation can be inverted, and the two together are
+\begin{equation}\label{eq:dirac}
+  (E-c\,\vect\sigma\cdot\vp)\,\phi_+=mc^2\,\phi_-,\qquad (E+c\,\vect\sigma\cdot\vp)\,\phi_-=mc^2\,\phi_+ .
+\end{equation}
+With $E\to\ii\hb\,\partial_t$ and $\vp\to-\ii\hb\nabla$ this is Dirac's equation, written for its two halves. Put in were only that energy and momentum act on waves in this way, and that both halves are equal for a particle at rest.
+
+\emph{Pauli's equation.} Let the particle have the charge $q$ and move in the potentials $\Phi$ and $\vect A$ of electric and magnetic fields. As usual, and this is put in, $E$ is then replaced by $E-q\Phi$ and $\vp$ by $\vect\Pi=\vp-q\vect A$. For the sum and the difference,
+$u=(\phi_++\phi_-)/\sqrt2$ and $w=(\phi_+-\phi_-)/\sqrt2$, \Eq{eq:dirac} becomes
+\begin{equation}
+  (E-q\Phi-mc^2)\,u=c\,\vect\sigma\cdot\vect\Pi\,w,\qquad (E-q\Phi+mc^2)\,w=c\,\vect\sigma\cdot\vect\Pi\,u .
+\end{equation}
+For a slow particle the bracket in the second equation is nearly $2mc^2$, so $w\simeq\vect\sigma\cdot\vect\Pi\,u/(2mc)$ is small. Put this into the first and use $(\vect\sigma\cdot\vect\Pi)^2=\vect\Pi^2-\hb q\,\vect\sigma\cdot\vect B$, with the magnetic field
+$\vect B=\nabla\times\vect A$. With the energy counted from $mc^2$ and $\vect s=\tfrac12\hb\vect\sigma$ the result is
+\begin{equation}\label{eq:pauli}
+  \ii\hb\,\partial_tu=\Bigl[\frac{(\vp-q\vect A)^2}{2m}+q\Phi-g\,\frac{q}{2m}\,\vect s\cdot\vect B\Bigr]u,\qquad g=2 .
+\end{equation}
+This is Pauli's equation, with the same $g=2$ as in \Sec{sec:g2}. The measured value for the electron is $2.00231930436118(26)$ \cite{Fan2023}. The excess is the radiative correction of quantum electrodynamics \cite{Schwinger1948}, which is not touched here.
+
+\emph{Schr\"odinger's equation.} Without a magnetic field the spin drops out, and for any potential energy $\mathcal V$
+\begin{equation}\label{eq:schroedinger}
+  \ii\hb\,\partial_tu=-\frac{\hb^2}{2m}\nabla^2u+\mathcal V\,u .
+\end{equation}
+The first correction comes from $E=\sqrt{m^2c^4+c^2p^2}=mc^2+p^2/2m-p^4/8m^3c^2+\dots$ and is smaller than the kinetic energy by the factor $v^2/4c^2$. That is $\val{slow:atom}$ for the electron in hydrogen and $\val{slow:cluster}$ for the heaviest clusters in an interferometer
+\cite{Pedalino2026}. Everything from \Sec{sec:rule} on concerns such slow bodies, and we use \Eq{eq:schroedinger} for them.
+
+\subsection{Where the charge sits: a test with hydrogen}\label{sec:charge}
+
+For a slow particle the three centres of \Eq{eq:centres} differ by $\vp\times\vect s/(2m^2c^2)$, a very small length. In an atom it can be measured, because the electric force on the electron depends on where exactly the charge is. Put the electron into a potential energy
+$\mathcal V(r)$ around a nucleus, and let its charge sit at one of the three centres $\vect R$. To first order
+\begin{equation}
+  \mathcal V(\vect R)\simeq\mathcal V(r)+\frac{\kappa}{2m^2c^2}\,\frac1r\frac{\dd\mathcal V}{\dd r}\;\vect L\cdot\vect s,\qquad
+  \kappa=+1\ (\vect Q),\quad 0\ (\vx),\quad -1\ (\vect X),
+\end{equation}
+with $\vect L=\vx\times\vp$, because $\nabla\mathcal V\cdot(\vp\times\vect s)=\mathcal V'\,(\vx\times\vp)\cdot\vect s/r$. The electron is also a magnet. Moving with the velocity $\vect v=\vp/m$ through the electric field $\vect E$ of the nucleus it feels the magnetic field $-\vect v\times\vect E/c^2$, and by \Eq{eq:pauli} this
+costs the energy $g\,\mathcal V'\,\vect L\cdot\vect s/(2m^2c^2r)$. We count this energy on its own, as classical electrodynamics does, wherever the charge sits. Together
+\begin{equation}\label{eq:spinorbit}
+  H_{LS}=\frac{g+\kappa}{2m^2c^2}\,\frac1r\frac{\dd\mathcal V}{\dd r}\;\vect L\cdot\vect s .
+\end{equation}
+For the level 2p of hydrogen $\mathcal V'=\alpha\hb c/r^2$, with the fine-structure constant $\alpha$. The mean of $1/r^3$ is $(\alpha mc/\hb)^3/24$, and $\vect L\cdot\vect s$ differs by $\tfrac32\hb^2$ between the total angular momenta $\tfrac32$ and $\tfrac12$. So the level is split by
+\begin{equation}\label{eq:finestructure}
+  \Delta E_{\rm 2p}=(g+\kappa)\,\frac{\alpha^4mc^2}{32} .
+\end{equation}
+
+Only the frame-independent centre, $\kappa=-1$, gives with $g=2$ the coefficient 1 that Dirac's equation has. (The equation says the same in other words. Its own coordinate, restricted to positive energies, is $\vect Q$ \cite{Zou2020}, and for $g=2$ the magnet is already contained in it, so $\mathcal V(\vect Q)$ alone gives the coefficient 1.) That the
+fine structure follows from a position whose components do not commute is known \cite{Deriglazov2016}. We use it as a question to nature. \Fig{fig:hydrogen} compares the three answers with the measured splitting, $\val{H:measured}(12)$\,MHz, the sum of two measured intervals \cite{HagleyPipkin1994,Bezginov2019}. The other two centres give two and three times the measured value. For $\vect X$ and $g=2$ the bare \Eq{eq:finestructure} gives $\val{H:unit}$\,MHz, which is \val{H:low}\,\% too low. We
+add the known corrections one by one: the measured $g$; the motion of the proton, which multiplies the splitting by $(1+m/M)^{-3}[(g-1)+g\,m/M]/(g-1)$ with the mass $M$ of the proton; and the next order in $\alpha^2$, which we take from Sommerfeld's exact formula for Dirac's equation. The result with all three is $\val{H:withnext}$\,MHz \status{calculated}. It is
+\val{H:gapwithnext}\,MHz from the measured value, about twice the error; smaller terms of quantum electrodynamics are left out.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{hydrogen}
+\caption{The fine structure of hydrogen. Left: the splitting of the level 2p if the charge sat at each of the three centres (dots), and the measured value (broken line). Right: what is left for the frame-independent centre when known corrections are added one by one, on a scale that is even near zero and
+logarithmic beyond; grey: the error of the measurement. What to see: only the centre that all observers share gives the measured splitting.}
+\label{fig:hydrogen}
+\end{figure}
+
+This does not test the length of \Sec{sec:rule}. It says that the centre whose smallest spread we use is no mathematical oddity: with the magnet counted on its own, it is the position at which the electromagnetic field finds the particle.

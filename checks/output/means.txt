@@ -1,0 +1,4 @@
+largest change of a probability: 1.2735411549471992e-17
+change of <p1>, <p2>: -9.065004258043082e-12 -7.298688392310637e-10   for scale <p1>, <p2>: 0.18481752333181695 0.017115172057052826
+change of <p1^2>: 1.000000   expected from body 1 alone, m^2 |K''(0)|: 1.000000
+change of <p2^2>: 6.250000   expected from body 2 alone, m^2 |K''(0)|: 6.250000

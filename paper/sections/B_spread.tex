@@ -1,0 +1,52 @@
+\section{The smallest spread of the frame-independent centre}\label{app:spread}
+
+This appendix proves Proposition~\ref{prop:spread}. Lengths are in units of $\lambda=\hb/(mc)$ and momenta in units of $mc$, so
+$\vect k=\vp/(mc)$ and $\epsilon=E/(mc^2)=\sqrt{1+k^2}$. The spin is $\vect s=\tfrac12\hb\vect\sigma$ with the Pauli matrices $\sigma_1,\sigma_2,\sigma_3$, and
+$\nabla$ is the gradient with respect to $\vect k$. A state is a function of $\vect k$ with two components, and on it $\vx=\ii\lambda\nabla$, so that
+\begin{equation}
+  \frac{\vect X}{\lambda}=\ii\nabla-\frac{\vect k\times\vect\sigma}{2(\epsilon+1)} .
+\end{equation}
+That this is the centre which all observers share can be tested: a boost has to carry every point of its line along,
+$\comm{X_i}{N_j}=\tfrac1{2c}\{X_j,\comm{X_i}{H}\}$ at $t=0$, with $\{A,B\}=AB+BA$ and $H=E$. The program confirms this with exact derivatives on two test
+functions. The other two centres of \Eq{eq:centres} miss it by \val{checkOthers} or more in the same units.
+
+\emph{Step 1: the square.} Let $\vect\ell=-\ii\vect k\times\nabla$ be the orbital angular momentum in units of $\hb$. The mixed terms in the square give
+$-\vect\sigma\cdot\vect\ell/(\epsilon+1)$. The last term gives $k^2/[2(\epsilon+1)^2]$, because
+$(\vect k\times\vect\sigma)^2=2k^2$, and $k^2=(\epsilon-1)(\epsilon+1)$ turns this into $\tfrac12-1/(\epsilon+1)$. Together
+\begin{equation}\label{eq:Xsquare}
+  \frac{\vect X^2}{\lambda^2}=-\nabla^2+\frac12-\frac{1+\vect\sigma\cdot\vect\ell}{\epsilon+1} .
+\end{equation}
+
+\emph{Step 2: one variable.} $\vect X^2$ keeps the orbital quantum number $l$ and the total angular momentum $l\pm\tfrac12$. In the first case ($+$)
+$\vect\sigma\cdot\vect\ell=l$, in the second ($-$, only for $l\ge1$) it is $-(l+1)$. With a wave function $u(k)/k$ times the angular part, \Eq{eq:Xsquare}
+becomes
+\begin{equation}
+  h_l^{+}=-\frac{\dd^2}{\dd k^2}+\frac{l(l+1)}{k^2}+\frac12-\frac{l+1}{\epsilon+1},\qquad
+  h_l^{-}=-\frac{\dd^2}{\dd k^2}+\frac{l(l+1)}{k^2}+\frac12+\frac{l}{\epsilon+1} .
+\end{equation}
+
+\emph{Step 3: the bound.} Every term of $h_l^{-}$ other than the $\tfrac12$ is positive, so $h_l^{-}>\tfrac12$. For $h_l^{+}$ use $\epsilon+1>k$. It
+follows that
+\begin{equation}
+  h_l^{+}\;>\;-\frac{\dd^2}{\dd k^2}+\frac{l(l+1)}{k^2}+\frac12-\frac{l+1}{k}
+  \;=\;\frac14+\Bigl(-\frac{\dd}{\dd k}+w\Bigr)\Bigl(\frac{\dd}{\dd k}+w\Bigr),\qquad w=\frac12-\frac{l+1}{k} .
+\end{equation}
+The product of the two brackets is an operator times its adjoint and therefore never negative. In plain words, this is the hydrogen problem, and $\tfrac14$ is its
+known lowest value. So $\vect X^2>\lambda^2/4$ in every state.
+
+\emph{Step 4: from the square to the spreads.} Let a pure state have the mean centre $\vect a$. Its three squared spreads add up to
+$\mean{(\vect X-\vect a)^2}$. Moving the state by $-\vect a$ changes $\vect X-\vect a$ into $\vect X$, and Step 3 applies to the moved state. A mixed state with
+the mean $\vect a$ is an average of pure states, and $\mean{(\vect X-\vect a)^2}$ is the average of numbers that are all above $\lambda^2/4$. A
+particle that is entangled with something else is in a mixed state. And the centre at a later time, measured in a state, is the centre at time zero, measured in
+the state that has moved on. This proves \Eq{eq:sumbound}.
+
+\emph{Step 5: nothing larger holds.} Take $u=k^{l+1}\ee^{-k/2}$, the lowest state of the hydrogen problem. The second bracket of Step 3 gives zero on it, so
+\begin{equation}
+  \mean{h_l^{+}}-\frac14=(l+1)\Bigl\langle\frac1k-\frac1{\epsilon+1}\Bigr\rangle<(l+1)\Bigl\langle\frac2{k^2}\Bigr\rangle=\frac1{2l+1},
+\end{equation}
+because $\epsilon<k+1$ and $\mean{1/k^2}=1/[(2l+1)(2l+2)]$ in this state. This goes to zero for large $l$. The typical momentum of the state is
+$2(l+1)\,mc$, so the states near the bound are fast. \hfill$\square$
+
+\emph{The other two centres.} For $\vx$ the square is $-\nabla^2$ alone, and it comes as close to zero as one likes. For $\vect Q$ the
+spin term is $\vect k\times\vect\sigma/[2\epsilon(\epsilon+1)]$, which dies out for large $k$. A wave packet that is wide in $\vect k$ and centred at a large $k$ makes both
+parts of $\vect Q$ small. Neither has a smallest spread.

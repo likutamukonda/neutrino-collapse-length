@@ -1,0 +1,44 @@
+% ---------------------------------------------------------------- numbers printed by code/paper_numbers.py
+% \val{key} sets the value of that key.  An unknown key stops the run, so no number can go missing unseen.
+\newcommand{\defval}[2]{\expandafter\gdef\csname val@#1\endcsname{#2}}
+\newcommand{\val}[1]{\ifcsname val@#1\endcsname\ensuremath{\csname val@#1\endcsname}\else
+  \PackageError{paper}{No number with the key '#1'}{Run code/paper_numbers.py or correct the key.}\fi}
+% ---------------------------------------------------------------- symbols
+\newcommand{\ii}{\mathrm{i}}                              % imaginary unit
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\hb}{\hbar}
+\newcommand{\Rz}{R_0}                                     % smearing length
+\newcommand{\mnu}{m_{\nu}}                                % mass of the lightest neutrino
+\newcommand{\EG}{E_G}                                     % gravitational energy of the difference
+\newcommand{\vect}[1]{\bm{#1}}
+\newcommand{\vx}{\vect{x}}\newcommand{\vy}{\vect{y}}\newcommand{\vz}{\vect{z}}
+\newcommand{\vp}{\vect{p}}\newcommand{\vS}{\vect{S}}
+\newcommand{\vJ}{\vect{J}}\newcommand{\vN}{\vect{N}}      % generators of rotations and of boosts
+\newcommand{\va}{\vect{a}}\newcommand{\vb}{\vect{b}}      % positions of body A and of body B
+\newcommand{\vps}{I}                                      % unit pseudoscalar, square -1
+\newcommand{\comm}[2]{\left[#1,#2\right]}
+\newcommand{\mean}[1]{\left\langle #1\right\rangle}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\Ub}{U}                                       % smeared pair energy
+\newcommand{\Vp}{V}                                       % interaction between the two bodies
+\renewcommand{\Re}{\operatorname{Re}}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\um}{\ensuremath{\,\mathrm{\mu m}}}
+\newcommand{\mPl}{m_{\mathrm P}}                        % Planck mass
+\newcommand{\meV}{\ensuremath{\,\mathrm{meV}}}
+% ---------------------------------------------------------------- how sure a statement is 
+\newcommand{\status}[1]{\textsl{[#1]}}                    % derived, calculated, interpretation, assumption, added postulate
+% ---------------------------------------------------------------- cross-references
+\newcommand{\Sec}[1]{Sec.~\ref{#1}}
+\newcommand{\Secs}[2]{Secs.~\ref{#1} and~\ref{#2}}
+\newcommand{\Eq}[1]{Eq.~\eqref{#1}}
+\newcommand{\Eqs}[2]{Eqs.~\eqref{#1} and~\eqref{#2}}
+\newcommand{\Fig}[1]{Fig.~\ref{#1}}
+\newcommand{\Tab}[1]{Table~\ref{#1}}
+\newcommand{\App}[1]{Appendix~\ref{#1}}
+% ---------------------------------------------------------------- a source that could not be opened yet; none may be left when the paper goes public
+\newcommand{\unconfirmed}{\textcolor{red!70!black}{[unconfirmed: source not opened yet]}}
+\newcommand{\citeu}[1]{\textcolor{red!70!black}{\cite{#1}$^{?}$}}
+% ---------------------------------------------------------------- the plain \input, needed inside tables before a rule
+\makeatletter\newcommand{\tablebody}[1]{\@@input generated/table_#1 }\makeatother

@@ -1,0 +1,129 @@
+\section{What the model leaves unchanged, and what it changes}\label{sec:changes}
+
+A term that destroys superpositions could do damage elsewhere. This section works out what \Eq{eq:master} does to probabilities, to mean motion, to quantum states bound by gravity, and to energy. The first three come out as in the textbooks.
+
+\subsection{Born's rule, Newton's second law and Newton's gravity}\label{sec:means}
+
+Consider particles or rigid bodies with masses $m_i$, positions $\vx_i$ and momenta $\vp_i$, and the Hamiltonian $H=\sum_i\vp_i^2/2m_i+\mathcal V(\vx_1,\dots,\vx_n)$ with any potential energy $\mathcal V$. Write $x$ for all positions together. The probability density of the positions is the diagonal of the density matrix, $P(x)=\rho(x,x)$; this is Born's rule.
+
+\begin{proposition}[what stays the same]\label{prop:means}
+Let $\rho$ obey \Eq{eq:master} with this $H$. Then in every state and at every time \status{derived}:
+\begin{align}
+  &\partial_tP+\sum_i\nabla_i\cdot\vect j_i=0,\qquad \vect j_i=\frac{\hb}{m_i}\,\mathrm{Im}\,\nabla_i\,\rho(x,x')\Big|_{x'=x}, \label{eq:continuity}\\
+  &m_i\,\frac{\dd\mean{\vx_i}}{\dd t}=\mean{\vp_i},\qquad \frac{\dd\mean{\vp_i}}{\dd t}=-\mean{\nabla_i\mathcal V}, \label{eq:newton}\\
+  &\frac{\dd\mean{\vp_i^2}}{\dd t}=-\mean{\vp_i\cdot\nabla_i\mathcal V+\nabla_i\mathcal V\cdot\vp_i}+4\pi G\hb\int\mu_i(\vx)^2\,\dd^3x , \label{eq:diffusion}
+\end{align}
+where $\mu_i$ is the smeared mass density of body $i$. \Eqs{eq:continuity}{eq:newton} are those of ordinary quantum mechanics. Only the last term of \Eq{eq:diffusion} is new.
+\end{proposition}
+
+The proof is short and stands in \App{app:means}. The reason in one sentence: in the position basis the new term multiplies $\rho(x,x')$ by a number that is zero for $x=x'$ and grows only with the square of $x-x'$, so it touches neither the probabilities nor their flow, but it adds a spread to the momenta. (The spread acts back with time: a free packet becomes very slightly wider, by an amount that \App{app:means} gives.) The program follows a density matrix on a line in an
+anharmonic force and finds \Eqs{eq:newton}{eq:diffusion} to \val{checkMoments} \status{calculated}.
+
+\emph{Newton's second law.} \Eq{eq:newton} is Ehrenfest's theorem: $m\,\dd^2\mean{\vx}/\dd t^2=\mean{\vect F}$ with the force $\vect F=-\nabla\mathcal V$. As long as the state is narrow compared with the distance over which the force changes, $\mean{\vect F(\vx)}$ is $\vect F(\mean{\vx})$, and the mean position follows Newton's law. For a force that is constant
+or grows evenly with the distance it does so exactly, however wide the state is; there the program finds no difference between the mean path with and without the new term ($\val{checkPath}$).
+
+\emph{Newton's gravitation.} For two bodies $\mathcal V=-Gm_Am_B/\abs{\vx_A-\vx_B}$, and \Eq{eq:newton} gives
+\begin{equation}\label{eq:gravitation}
+  m_A\frac{\dd^2\mean{\vx_A}}{\dd t^2}=-Gm_Am_B\,\Bigl\langle\frac{\vx_A-\vx_B}{\abs{\vx_A-\vx_B}^3}\Bigr\rangle=-m_B\frac{\dd^2\mean{\vx_B}}{\dd t^2} .
+\end{equation}
+Near the surface of the Earth $\mathcal V=mgz$, the mass drops out, and all bodies fall with the same mean acceleration $g$. The inverse-square force was put into $H$, so \Eq{eq:gravitation} is no discovery. What it says is that the decay of superpositions does not spoil it: no body falls differently and no orbit
+shifts, for any $\Rz$. If the attraction itself were smeared, it would be weaker below $2\Rz$; \Sec{sec:againstlength} discusses that version.
+
+\subsection{Quantum states bound by gravity: neutrons above a mirror}\label{sec:neutrons}
+
+Quantum mechanics and Newton's gravity have been seen to work together in one system that both rule completely: a very slow neutron that bounces on a flat mirror in the gravity of the Earth. For $z>0$, \Eq{eq:schroedinger} reads
+\begin{equation}
+  -\frac{\hb^2}{2m_n}\frac{\dd^2\psi}{\dd z^2}+m_n g z\,\psi=E\,\psi,\qquad \psi(0)=0 .
+\end{equation}
+The solutions are Airy functions, and the energies are
+\begin{equation}\label{eq:airy}
+  E_n=\Bigl(\frac{m_n g^2\hb^2}{2}\Bigr)^{1/3}a_n,\qquad a_1=2.338,\ a_2=4.088,\ a_3=5.521,\dots,
+\end{equation}
+where $-a_n$ are the zeros of the function $\mathrm{Ai}$. The lowest state reaches up to about $E_1/(m_ng)=\val{n:height}\um$. Transitions between the levels have been driven and their frequencies measured \cite{Cronenberg2018,Micko2023}. \Fig{fig:neutrons} compares them with \Eq{eq:airy}, for which nothing is fitted: $g$ was measured next to the
+experiments with falling bodies.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{neutrons}
+\caption{Neutrons above a mirror. Left: the probability density of four states, drawn at the height of their energies. Right: the frequencies of the transitions from the lowest level, calculated from \Eq{eq:airy} (dashes) and measured (dots) \cite{Cronenberg2018,Micko2023}; below, measured minus calculated. The error of the last point is $0.12$\,Hz. What to see:
+quantum states bound by gravity are where Schr\"odinger's equation with Newton's $mgz$ puts them, to better than half a percent.}
+\label{fig:neutrons}
+\end{figure}
+
+The first two agree within \val{nsigma:14} errors. The third is the sharpest and lies \val{nsigma:16} errors, or \val{npercent:16}\,\%, too high. Its authors work through several disturbances of the size of $0.1$\,Hz, among them the rotation of the Earth; with these removed, the $g$ that follows from the neutrons is within $1.5$ errors of the local value \cite{Micko2023}. Our model
+has no part in this. The new term is no energy and shifts no level. It broadens them, by less than $\val{n:rule}$ per second for every neutrino mass that KATRIN allows.
+
+\subsection{Heat and noise}\label{sec:heat}
+
+The last term of \Eq{eq:diffusion} is the price of the model. For a particle that is small against $\Rz$, $\int\mu^2\,\dd^3x=3m^2/(4\pi\Rz^3)$, and the mean of $\vp^2$ grows by $3G\hb m^2/\Rz^3$ per second. The kinetic energy of the particle, $\vp^2/2m$, then grows in proportion to its mass. Summed over all particles of a body of mass $M$, whatever it is made of and whatever its state,
+\begin{equation}\label{eq:heat}
+  \frac{1}{M}\frac{\dd\mean E}{\dd t}=\frac{3\,G\hb}{2\Rz^3}=\frac{12\,G\,\mnu^3c^3}{\hb^2} \qquad\status{derived}.
+\end{equation}
+The first form is known \cite{Bahrami2014,VinanteUlbricht2021}\footnote{For a Gaussian of width $\sigma$ along each axis, Ref.~\cite{VinanteUlbricht2021} writes $G\hb/(4\sqrt\pi\sigma^3)$. It equals ours for $\Rz=(6\sqrt\pi)^{1/3}\sigma\simeq2.2\,\sigma$, so the two agree in the factor $G/2$ as well.}, the second is what the postulate makes of it: all matter warms at one rate, which only the mass of the lightest neutrino decides, and for $\mnu\to0$ it stops. The unit is W/kg if $\mnu$ is in kg. For $\mnu=1\meV$ the
+rate is $\val{heat:1}$\,W/kg, and it grows with the third power of the mass.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{heating}
+\caption{Heat that the model puts into matter, against the smearing length (broken line, \Eq{eq:heat}), and the part of it that the postulate allows (thick line). Triangles: powers that have been measured or inferred and that no unknown source may exceed \cite{VinanteUlbricht2021}, drawn where the model would reach them. Below: lower limits on $\Rz$ from three searches for radiation, as
+collected in Ref.~\cite{Curceanu2026}. What to see: the postulate lies more than ten powers of ten below every measured ceiling.}
+\label{fig:heating}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{What the new term adds to matter, against what has been measured. The first three rows are orders of magnitude and give the total power per kilogram in W/kg that is left unexplained or that leaves the body. The last row is the noise in the relative acceleration of two free cubes of 1.93\,kg in space, in $\mathrm{m\,s^{-2}/\sqrt{Hz}}$.}
+\label{tab:heating}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Body & Measured & Model, $\mnu=5\meV$ & Model, $\mnu=450\meV$\\
+\midrule
+\tablebody{heating}
+\midrule
+LISA Pathfinder \cite{LisaPathfinder2018} & $\val{lisameas}$ & $\val{lisa}$ & $\val{lisa}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\Fig{fig:heating} and \Tab{tab:heating} compare this with measurements. The coldest pieces of copper in a laboratory take up about $10^{-11}$\,W/kg from unknown sources; the planet Neptune and the coldest neutron stars radiate more \cite{VinanteUlbricht2021,TilloyStace2019}. At the
+upper limit of KATRIN, $\mnu=\val{KATRINmeV}\meV$ \cite{Katrin2025}, the model gives $\val{heat:450}$\,W/kg. In the age of the universe that would
+warm water by \val{warm:450}\,K.
+
+The same shaking makes charges radiate, and the search for that radiation gives the strongest limit today,
+$\Rz>\val{blurmin}$\,m at 95\,\% \cite{Curceanu2026}. Since the smallest $\Rz$ that KATRIN leaves
+open is \val{RkatrinOverLimit} times larger and the rate falls at least as $1/\Rz^3$, the radiation expected
+here is at most $\val{radcut:450}$ of what that search excludes.
+
+\emph{Noise.} The centre of a body is shaken as well. \App{app:means} derives the random acceleration. A body that is large against $\Rz$, with the density $\varrho$ and the mass $M$, gets
+\begin{equation}\label{eq:noise}
+  \sqrt{S_a}=\sqrt{\frac{8\pi G\hb\varrho}{3M}}\qquad\text{(one axis, one-sided)}
+\end{equation}
+whatever $\Rz$ is, so here the postulate plays no role. For the two cubes of the space mission LISA Pathfinder the noise in their distance is $\sqrt2$ times that, \val{lisaratio} times below what was measured \cite{LisaPathfinder2018}. So heat, radiation and noise do not speak against the
+model, but they do not test it either.
+
+\subsection{How far a free body spreads}\label{sec:border}
+
+In ordinary quantum mechanics a free wave packet spreads for ever, whatever its mass. In the model two times compete. A packet of width $\sigma$ widens noticeably in the time $2m\sigma^2/\hb$. The coherence over that width is lost in the time $\hb/\EG(\sigma)$. Narrow packets widen before anything else happens; wide ones lose their
+coherence first. The two times are equal at one width, $\sigma_*$. For $\sigma_*<\Rz$ \Eq{eq:EGsmall} gives $\EG=Gm^2\sigma^2/(2\Rz^3)$ and
+\begin{equation}\label{eq:width}
+  \sigma_*=\Bigl(\frac{\hb^2\Rz^3}{Gm^3}\Bigr)^{1/4} .
+\end{equation}
+This balance is Di\'osi's idea \cite{Diosi1987}. A body left to itself ends as a mixture of packets of about this width, and each single run of an experiment finds one of them; \App{app:means} calculates $\sigma_*/\sqrt2$ for it. The width equals $\Rz$ at $m^3=\hb^2/(G\Rz)$. With the postulate and the Planck mass
+$\mPl=\sqrt{\hb c/G}$ this gives the border mass \status{derived from the postulate}
+\begin{equation}\label{eq:bordermass}
+  \boxed{\;m_*=\bigl(2\,\mPl^2\,\mnu\bigr)^{1/3}\;}\qquad\text{and}\qquad \sigma_*=\Rz\,\Bigl(\frac{m_*}m\Bigr)^{3/4}\quad(m\ge m_*) .
+\end{equation}
+For $\mnu=1$, $5$ and $450\meV$ it is $\val{mc:1}$, $\val{mc:5}$ and $\val{mc:450}$\,kg; the cube root makes it insensitive to the unknown mass. Heavier bodies are held in packets narrower than $\Rz$. Lighter ones spread beyond $\Rz$, where the lifetime stops falling with the distance, and $\sigma_*$ then grows even faster towards small masses. \Fig{fig:width} shows both
+branches from the full formula \status{calculated}. All this is meant in order of magnitude, since another definition of ``equal'' moves $m_*$ by a factor of about two. For $\mnu\to0$ the width grows beyond every limit for every mass, and ordinary quantum mechanics is back.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{width}
+\caption{How wide a free body spreads before its coherence is lost, against its mass, for a lightest neutrino of $5\meV$ (line) and from $0.1\meV$ (upper edge of the band) to $450\meV$ (lower edge). Broken line: the radius of the body, a ball of water. Dots: the distances and masses of the interference experiments of \Sec{sec:interference}. What to see: atoms and clusters lie far below the curve, where the
+model does nothing that could be noticed; for a grain of dust the packet is far narrower than the grain.}
+\label{fig:width}
+\end{figure}
+
+So the two familiar worlds come out as limits. A ball of water of the mass $m_*$ at $5\meV$ has a radius of
+\val{mcradius:5}\,nm and is about \val{mcratio:5} times heavier than the largest clusters that have shown interference. Far below it, bodies obey Schr\"odinger's equation and the new term does nothing that could be noticed. At $\val{ownsize:5}$\,kg the packet is as wide as the body itself, $\val{ownradius:5}\um$. Far above that, a body is found in packets much narrower than its own size, with Born's probabilities, and their centres obey Newton's laws. For a crystal of $10^{-14}$\,kg at $5\meV$ the width $\sigma_*$ is \val{sigma:5}\,nm. A beam splitter can still drive the positions of such a body further apart, but the coherence between them then lasts only for the lifetime of
+\Sec{sec:lifetimes}. That is what an experiment can refute.

@@ -1,0 +1,41 @@
+\section{The equations in one table}\label{sec:equations}
+
+\Tab{tab:equations} lists the equations of this paper: first the known ones that it recovers, then those that it proposes. The second column says how each came in. \emph{Put in} means that the usual form was assumed, \emph{derived} that it follows from other statements of the paper, \emph{common} that every model of the class has it. Nothing in this paper is fitted to data. Recovering a known equation is a duty
+and no evidence for the model: a model that failed there would be wrong, one that passes is only still allowed.
+
+{\footnotesize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{45mm}>{\raggedright\arraybackslash}p{21mm}>{\raggedright\arraybackslash}p{8mm}>{\raggedright\arraybackslash}p{23mm}>{\raggedright\arraybackslash}p{22mm}>{\raggedright\arraybackslash}p{28mm}@{}}
+\caption{Equations recovered and equations proposed. ``Correction'' is the first change that our model makes to a known equation. A dash means that there is nothing to compare with.}\label{tab:equations}\\
+\toprule
+Equation & Status & Sec. & Holds & Correction & Measured\\
+\midrule
+\endfirsthead
+\toprule
+Equation & Status & Sec. & Holds & Correction & Measured\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{6}{@{}l}{\emph{Known equations that the paper recovers}}\\[2pt]
+Lorentz transformation of $\vN$ and $\vJ$, \Eq{eq:boost} & common to all relativistic models & \ref{sec:complexvector} & at all speeds & none & -- \\
+$\comm{X_i}{X_j}=\ii\hb\,\varepsilon_{ijk}S_k/(mc)^2$, \Eq{eq:qq} & recovered (derived) & \ref{sec:sharp} & free particle & none & through the fine structure, below\\
+Dirac's equation, \Eq{eq:dirac} & recovered (derived from boosts) & \ref{sec:dirac} & free, or in given fields & none & -- \\
+Pauli's equation with $g=2$, \Eq{eq:pauli} & recovered (derived) & \ref{sec:g2}, \ref{sec:dirac} & $v\ll c$ & none; radiative correction $0.12\,\%$ known & $g=2.002\,319\,304$ $361\,18(26)$ \cite{Fan2023}\\
+Schr\"odinger's equation, \Eq{eq:schroedinger} & recovered (derived) & \ref{sec:dirac} & $v\ll c$, no magnetic field & $v^2/4c^2$, at most $\val{slow:atom}$ here & fringes up to 172\,000\,u \cite{Pedalino2026}\\
+Fine structure $\alpha^4mc^2/32$, \Eq{eq:finestructure} & recovered (derived) & \ref{sec:charge} & hydrogen, 2p & none; bare $\val{H:unit}$\,MHz, with the known corrections $\val{H:withnext}$\,MHz & $\val{H:measured}(12)$\,MHz \cite{HagleyPipkin1994,Bezginov2019}\\
+Di\'osi's equation and $\tau=\hb/\EG$, \Eqs{eq:master}{eq:tau} & put in & \ref{sec:master} & slow bodies & -- & no decay seen\\
+Newton's $-Gm_Am_B/r$ & put in & \ref{sec:needs}, \ref{sec:means} & weak gravity & none (smeared version: weaker below $2\Rz$) & unchanged down to $52\um$ \cite{Lee2020}\\
+Born's rule and continuity, \Eq{eq:continuity} & recovered (derived) & \ref{sec:means} & every state & none, exactly & -- \\
+Newton's second law for means, \Eq{eq:newton} & recovered (derived) & \ref{sec:means} & every state; $\mean{\vect F(\vx)}\simeq\vect F(\mean\vx)$ for narrow ones & none, exactly & -- \\
+Levels of a neutron on a mirror, \Eq{eq:airy} & recovered (derived) & \ref{sec:neutrons} & slow neutron, even gravity & none; width below $\val{n:rule}$\,s$^{-1}$ & three lines, off by \val{npercent:13}, \val{npercent:14} and \val{npercent:16}\,\% \cite{Cronenberg2018,Micko2023}\\
+Limiting distances $0.850872\,\sigma$, $2.21093\,\sigma$ and $1-1/\sqrt2$ steps & recovered (derived) & \ref{sec:arr2}, \ref{sec:wide} & as in Refs.~\cite{Trillo2025,LaytonPanella2026} & none & not yet possible\\[4pt]
+\multicolumn{6}{@{}l}{\emph{Equations that the paper proposes}}\\[2pt]
+$\sum_i\Delta X_i^2>(\hb/2mc)^2$, \Eq{eq:sumbound} & proposed here, proved & \ref{sec:sharp} & every state of a free spin $\tfrac12$ & -- & -- \\
+$\Rz=\hb/(2\mnu c)$, \Eq{eq:rule} & proposed here, postulate & \ref{sec:length} & $\mnu>0$; for $\mnu\to0$ quantum mechanics & -- & needs $\Rz>\val{blurmin}$\,m \cite{Curceanu2026}; has $\Rz\ge\val{Rkatrin}\um$\\
+Lifetimes, \Eqs{eq:lifetime}{eq:weigh} & proposed here (form known, $\mnu$ new) & \ref{sec:lifetimes} & bodies small against $\Rz$ & -- & longer than 70\,s for an atom \cite{Panda2024}\\
+Heat $12G\mnu^3c^3/\hb^2$ per mass, \Eq{eq:heat} & proposed here (first form known) & \ref{sec:heat} & all matter, every state & -- & below about $10^{-11}$\,W/kg \cite{VinanteUlbricht2021}; ours at most $\val{heat:450}$\\
+Border mass $m_*=(2\mPl^2\mnu)^{1/3}$ and width $\sigma_*$, \Eq{eq:bordermass} & proposed here (balance known), order of magnitude & \ref{sec:border} & free bodies small against $\Rz$; for $\mnu\to0$ quantum mechanics & -- & interference up to $\val{clustermass}$\,kg \cite{Pedalino2026}, ours $\val{mc:5}$\,kg at 5\meV\\
+Condition for entanglement, \Eq{eq:condition} & proposed here, proved (two positions: Ref.~\cite{LaytonPanella2026}) & \ref{sec:thethm} & every smearing, any number of positions & -- & not yet possible\\
+Two sheets: wavelength above $4\pi D/\ln2$, \Eq{eq:sheet} & proposed here, derived & \ref{sec:sheets} & $D\gg\Rz$ & -- & not yet possible\\
+$\mnu\,x<\val{borderhalf}\,\hb/c$, \Eq{eq:massdistance} & proposed here, calculated & \ref{sec:bose} & two positions each, small bodies & -- & not yet possible\\
+\end{longtable}}

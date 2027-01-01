@@ -1,0 +1,2 @@
+label,noise_m_per_s2_per_rootHz,error,mass_kg,side_m,source,where_in_the_source
+LISA Pathfinder (two gold-platinum cubes),1.74e-15,0.05e-15,1.928,0.046,LisaPathfinder2018,"abstract: 1.74 +- 0.05 fm s^-2 / sqrt(Hz) above 2 mHz; text: cubes of 46 mm and 1.928 kg"
